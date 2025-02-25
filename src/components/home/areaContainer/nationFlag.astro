@@ -1,0 +1,64 @@
+---
+interface Props {
+  nation: string;
+}
+
+const { nation } = Astro.props;
+
+// 国家名称到国旗emoji的映射
+const nationToFlag: Record<string, string> = {
+  'argentina': '🇦🇷',
+  'australia': '🇦🇺',
+  'belarus': '🇧🇾',
+  'belgium': '🇧🇪',
+  'brazil': '🇧🇷',
+  'canada': '🇨🇦',
+  'chile': '🇨🇱',
+  'china': '🇨🇳',
+  'colombia': '🇨🇴',
+  'cuba': '🇨🇺',
+  'denmark': '🇩🇰',
+  'ecuador': '🇪🇨',
+  'egypt': '🇪🇬',
+  'ethiopia': '🇪🇹',
+  'finland': '🇫🇮',
+  'france': '🇫🇷',
+  'germany': '🇩🇪',
+  'iceland': '🇮🇸',
+  'india': '🇮🇳',
+  'italy': '🇮🇹',
+  'japan': '🇯🇵',
+  'korea': '🇰🇷',
+  'mexico': '🇲🇽',
+  'netherlands': '🇳🇱',
+  'newzealand': '🇳🇿',
+  'norway': '🇳🇴',
+  'portugal': '🇵🇹',
+  'russia': '🇷🇺',
+  'spain': '🇪🇸',
+  'sweden': '🇸🇪',
+  'switzerland': '🇨🇭',
+  'turkey': '🇹🇷',
+  'uk': '🇬🇧',
+  'usa': '🇺🇸',
+
+  
+  
+  
+  
+  // 可以根据需要添加更多国家
+};
+
+const flag = nationToFlag[nation.toLowerCase()] || '🏳️'; // 如果找不到对应国家，显示白旗
+---
+
+<span class="nation-flag" title={nation}>
+  {flag}
+</span>
+
+<style>
+  .nation-flag {
+    font-size: 1.2em;
+    cursor: help;
+  }
+</style>

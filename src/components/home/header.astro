@@ -1,0 +1,77 @@
+---
+
+---
+
+<header class="flex justify-between  bg-white dark:bg-black/90 dark:text-white fixed top-0 left-0 right-0 z-50 px-4 py-3">
+	<div class="flex gap-4 items-center">
+        <div class="flex flex-col items-center">
+            <span class="font-openSans text-[20px] font-bold uppercase">cxdhub</span>
+           <div class="flex">
+            <div class="w-2 h-[2px] bg-red-500 "></div>
+            <div class="w-2 h-[2px] bg-blue-500 "></div>
+            <div class="w-4 h-[2px] bg-yellow-500 "></div>
+            <div class="w-2 h-[2px] bg-gray-300 "></div>
+            <div class="w-3 h-[2px] bg-green-500 "></div>
+            <div class="w-2 h-[2px] bg-black "></div>
+            <div class="w-3 h-[2px] bg-orange-500 "></div>
+            <div class="w-2 h-[2px] bg-green-500 "></div>
+            <div class="w-1 h-[2px] bg-blue-500 "></div>
+           </div>
+           <span class="font-smile text-[14px] tracking-widest mt-1">让网站更有创意</span>
+        </div>
+        
+    </div>
+    <div class="flex gap-6 pt-2">
+        <svg width="19" height="20" viewBox="0 0 19 20" fill="transparent" stroke="currentColor" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="13.1878" cy="3.70833" r="2.70833" stroke-width="2"/>
+            <circle cx="5.0625" cy="9.125" r="4.0625" stroke-width="2"/>
+            <circle cx="13.8649" cy="15.2187" r="3.38542" stroke-width="2"/>
+            <path d="M7.77051 11.1562L11.833 13.8646" stroke-width="2"/>
+            <path d="M8.44824 7.09375L11.1566 5.0625" stroke-width="2"/>
+        </svg>
+            
+            
+       <div id="theme-toggle">
+            <svg class="block dark:hidden" width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M18.8039 11.8772L19.7822 12.0848C19.8661 11.6893 19.7036 11.2822 19.3704 11.0532C19.0373 10.8241 18.599 10.8182 18.2598 11.0382L18.8039 11.8772ZM10.1005 1.00055L10.8004 1.71471C11.0892 1.43171 11.1791 1.00269 11.0283 0.627571C10.8775 0.252448 10.5157 0.00503019 10.1114 0.000608884L10.1005 1.00055ZM18.2598 11.0382C17.3217 11.6466 16.2037 12 15 12V14C16.6014 14 18.0958 13.5284 19.3481 12.7162L18.2598 11.0382ZM15 12C11.6863 12 9 9.31371 9 6H7C7 10.4183 10.5817 14 15 14V12ZM9 6C9 4.32116 9.6882 2.80486 10.8004 1.71471L9.40048 0.286386C7.92027 1.7372 7 3.76203 7 6H9ZM10 2C10.0299 2 10.0597 2.00016 10.0895 2.00049L10.1114 0.000608884C10.0743 0.00020328 10.0372 0 10 0V2ZM2 10C2 5.58172 5.58172 2 10 2V0C4.47715 0 0 4.47715 0 10H2ZM10 18C5.58172 18 2 14.4183 2 10H0C0 15.5228 4.47715 20 10 20V18ZM17.8257 11.6697C17.0583 15.2867 13.8448 18 10 18V20C14.8088 20 18.8227 16.6068 19.7822 12.0848L17.8257 11.6697Z" fill="black"/>
+            </svg>   
+            <svg class="hidden dark:block" width="22" height="22" viewBox="0 0 22 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="10.9998" cy="11.0003" r="4.99978" fill="white"/>
+                <path d="M18.5 11.0002H20.9999" stroke="white" stroke-width="1.66659" stroke-linecap="round"/>
+                <path d="M1 11.0002H3.49989" stroke="white" stroke-width="2" stroke-linecap="round"/>
+                <path d="M16.3037 16.3035L18.0714 18.0712" stroke="white" stroke-width="2" stroke-linecap="round"/>
+                <path d="M3.92969 3.92944L5.69738 5.69713" stroke="white" stroke-width="2" stroke-linecap="round"/>
+                <path d="M11 18.5L11 20.9999" stroke="white" stroke-width="2" stroke-linecap="round"/>
+                <path d="M11 1.00049L11 3.50038" stroke="white" stroke-width="2" stroke-linecap="round"/>
+                <path d="M5.69629 16.3035L3.9286 18.0712" stroke="white" stroke-width="2" stroke-linecap="round"/>
+                <path d="M18.0703 3.92944L16.3026 5.69713" stroke="white" stroke-width="2" stroke-linecap="round"/>
+                <path d="M18.5 11.0002H20.9999" stroke="white" stroke-width="2" stroke-linecap="round"/>
+                <path d="M1 11.0002H3.49989" stroke="white" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+       </div>
+            
+    </div>
+
+</header>
+
+
+
+
+<script>
+    // 获取用户之前保存的主题设置
+    const theme = localStorage.getItem('theme') || 'light';
+    // 初始化时应用保存的主题
+    if (theme === 'dark') {
+        document.documentElement.classList.add('dark');
+    }
+
+    const themeToggle = document.getElementById('theme-toggle') as HTMLElement;
+    themeToggle.addEventListener('click', () => {
+        // 切换dark类
+        document.documentElement.classList.toggle('dark');
+        // 保存当前主题设置到localStorage
+        const isDark = document.documentElement.classList.contains('dark');
+        localStorage.setItem('theme', isDark ? 'dark' : 'light');
+    });
+
+</script>

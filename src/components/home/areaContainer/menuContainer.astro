@@ -1,0 +1,36 @@
+---
+import AreaContainer from "./areaContainer.astro";
+import TopMenuBar from "./topMenuBar.astro";
+
+
+interface MenuContainerProps {
+    menuData: {
+        menuName: string;
+        data: {
+            areaName: string;
+            folderName?: string;
+            areaSites: {
+                siteName: string;
+                siteUrl: string;
+                text: string;
+                hashTags: string[];
+                customSize?: {
+                    width?: number;
+                    height?: number;
+                };
+            }[];
+        }[];
+    };
+}
+
+const { menuData } = Astro.props;
+---
+
+<div class="flex flex-col gap-6  ">
+    <TopMenuBar menuName={menuData.menuName} />
+    {menuData.data.map((area: any) => (
+        <AreaContainer areaName={area.areaName} folderName={area.folderName} areaSites={area.areaSites} />
+    ))}
+    <div class="h-[20px]"></div>
+</div>
+

@@ -1,0 +1,42 @@
+---
+import OneItem from "./oneItem.astro"
+
+interface AreaContainerProps {
+    areaName: string;
+    folderName?: string;
+    areaSites: {
+        siteName: string;
+        siteUrl: string;
+        text: string;
+        hashTags: string[];
+        customSize?: {
+            width?: number;
+            height?: number;
+        };
+    }[];
+}
+
+const { areaName, folderName, areaSites=[] } = Astro.props;
+---
+
+<div class="flex flex-col gap-2">
+    <div class="flex items-center justify-between">
+        <span class="text-[16px] tracking-wider text-black/50 dark:text-white/80">{areaName}</span>
+        <!-- <div class="flex items-center gap-2">
+            <div class="w-[30px] h-[1px] bg-black/20"></div>
+            <span class="font-opticianSans text-xl">{areaSites.length}</span>
+        </div> -->
+    </div>
+    <div class="flex gap-4 ">
+        <div class=" self-stretch py-2">
+            <div class="w-[1px] h-full rounded-full bg-black/10"></div>
+        </div>
+        <div class="flex flex-col gap-4">
+            {areaSites.map((site: any) => (
+                <OneItem siteName={site.siteName} siteUrl={site.siteUrl} text={site.text} hashTags={site.hashTags} customSize={site.customSize} folderName={folderName}  nationality={site.nationality} mediaLinks={site.mediaLinks} />
+            ))}
+        </div>
+    </div>
+
+</div>
+

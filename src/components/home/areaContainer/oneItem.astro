@@ -1,0 +1,81 @@
+---
+import { Image } from "astro:assets";
+import HashTag from "./hashTag.astro";
+import NationFlag from "./nationFlag.astro";
+import MediaLinks from "./mediaLinks.astro";
+interface OneItemProps {
+    siteName: string;
+    siteUrl: string;
+    text: string;
+    folderName?: string;
+    hashTags: string[];
+    customSize?: {
+        width?: number;
+        height?: number;
+    };
+    nationality?: string;
+    mediaLinks?: {
+        xUrl?: string;
+        githubUrl?: string;
+    };
+}
+
+const { siteName, siteUrl, text, folderName , hashTags, customSize, nationality, mediaLinks } = Astro.props;
+
+// 动态导入图片
+console.log(folderName);
+const webLogo = await import(`../../../assets/imgs/webLogos/${folderName}/${siteName}.png`);
+
+---
+
+
+<div class="flex flex-col gap-2  dark:text-white">
+    <!-- 第一行 -->
+    <div class="flex justify-between">
+        <a href={siteUrl} target="_blank">
+            <div class="flex items-center gap-2">
+                <Image src={webLogo.default} alt="Logo" width={customSize?.width || 30} height={customSize?.height || 30} densities={[1,2]} />
+                <span class="font-openSans font-[600] text-[18px] capitalize">{siteName}</span>
+                {
+                    nationality && (
+                        <NationFlag nation={nationality} />
+                    )
+                }
+            </div>
+        </a>
+        <div class="flex items-center gap-6">
+            <svg width="19" height="16" viewBox="0 0 19 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M15.9613 9.11623C17.6396 7.43798 17.6396 4.71701 15.9613 3.03876C14.2831 1.36052 11.5621 1.36052 9.88384 3.03876L9.4541 3.46851" stroke="#BDBDBD"/>
+                <path d="M10.6596 4.58204L9.11621 3.03867C7.43797 1.36043 4.71699 1.36043 3.03875 3.03867C1.3605 4.71692 1.3605 7.43789 3.03875 9.11614L9.11621 15.1936" stroke="#BDBDBD"/>
+                <path d="M10 12H16" stroke="#BDBDBD"/>
+                <path d="M13 9V15" stroke="#BDBDBD"/>
+            </svg>
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path fill-rule="evenodd" clip-rule="evenodd" d="M3 4H2C0.895431 4 0 4.89543 0 6V14C0 15.1046 0.895431 16 2 16H10C11.1046 16 12 15.1046 12 14V13H11V14C11 14.5523 10.5523 15 10 15H2C1.44772 15 1 14.5523 1 14V6C1 5.44772 1.44772 5 2 5H3V4Z" fill="#BDBDBD"/>
+                <rect x="4.5" y="0.5" width="11" height="11" rx="1.5" stroke="#BDBDBD"/>
+            </svg>
+              
+        </div>
+    </div>
+
+    <!-- 文字描述 -->
+     <span class="text-[14px] text-black/60 line-clamp-2 dark:text-white/80">
+        {text}
+     </span>
+
+     <!-- 标签 -->
+     <div class="flex gap-6">
+        <div class="flex gap-2">
+            {hashTags.map((tag: string) => (
+                <HashTag tagText={tag} />
+            ))}
+         </div>
+         {
+            mediaLinks && (
+                <MediaLinks xUrl={mediaLinks.xUrl} githubUrl={mediaLinks.githubUrl} />
+            )
+         }
+     </div>
+</div>
+
+

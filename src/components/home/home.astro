@@ -1,0 +1,22 @@
+---
+import Header from './header.astro';
+
+import MenuContainer from './areaContainer/menuContainer.astro';
+import SiteData from '../../data/siteData.json';
+import { Image } from 'astro:assets';
+
+import HeroImage from '../../assets/imgs/temp/hero.png';
+---
+
+<div class="p-4 flex flex-col">
+	<Header />
+	<Image class="mt-20" src={HeroImage} alt="hero"  width={1000} densities={[1, 2]}/>
+	<div class="flex flex-col pt-10">
+		{
+			SiteData.map((data) => (
+				<MenuContainer menuData={data} />
+			))
+		}
+	</div>
+</div>
+

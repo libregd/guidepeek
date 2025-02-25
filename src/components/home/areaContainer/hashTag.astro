@@ -1,0 +1,11 @@
+---
+interface Props {
+    tagText: string;
+}
+
+const {tagText} = Astro.props;
+---
+<div class="border rounded-full px-2 py-[2px] flex items-center justify-center gap-[1px] dark:border-white/20">
+    <!-- <span class="text-[12px] font-bold font-opticianSans text-black/80  dark:text-white/80">#</span> -->
+  <span class="text-[11px] font-bold  dark:text-white/60">{tagText}</span>
+</div>

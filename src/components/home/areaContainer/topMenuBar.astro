@@ -1,0 +1,25 @@
+---
+import SlashIcon from './smallComponents/SlashIcon.astro';
+
+interface TopMenuBarProps {
+    menuName: string;
+}
+
+const { menuName } = Astro.props;
+---
+
+<div class=" dark:text-white sticky top-20 z-10 bg-white dark:bg-black/95 pb-2 w-full ">
+
+  
+    <div class="flex items-center gap-[5px] ">
+      <SlashIcon />
+      <div class="w-5 h-[2px] bg-black absolute left-0 translate-x-[-18px]"></div>
+    <span class="font-bold text-[16px]">{menuName}</span>
+    <div class="relative items-center flex">
+      <SlashIcon />
+      <div class="w-[320px] h-[2px] bg-black absolute right-0 translate-x-[317px]"></div>
+    </div>
+    </div>
+ 
+
+</div>

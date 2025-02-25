@@ -1,0 +1,429 @@
+[
+   {
+    "menuName": "优秀作品",
+    "data": [
+        {
+            "areaName": "设计师社区",
+            "folderName": "design-plats",
+            "areaSites": [
+                {
+                    "siteName": "behance",
+                    "siteUrl": "https://www.behance.net/",
+                    "text": "Adobe 旗下的创意社区，设计师和艺术家可以展示作品，涵盖平面设计、UI/UX、动画、摄影等多个领域，同时支持评论和合作，适合灵感探索与行业交流。",
+                    "hashTags": ["审美", "作品", "灵感"]
+                },
+                {
+                    "siteName": "dribbble",
+                    "siteUrl": "https://dribbble.com/",
+                    "text": "专注于 UI/UX 设计、插画和品牌设计的创意平台，设计师可以分享作品、寻找灵感，并与全球同行交流，部分功能适合自由职业者和招聘需求。",
+                    "hashTags": ["设计", "灵感", "创意"]
+                }
+            ]
+        },
+        {
+            "areaName": "创意网站评比",
+            "folderName": "design-awards",
+            "areaSites": [
+                {
+                    "siteName": "awwwards",
+                    "siteUrl": "https://www.awwwards.com/",
+                    "text": "全球知名网页设计奖项平台，评选优秀网站，关注创新交互、视觉设计和用户体验，是设计师和开发者寻找灵感的重要参考网站。",
+                    "hashTags": ["设计", "灵感", "创意"]
+                },
+                {
+                    "siteName": "fwa",
+                    "siteUrl": "https://www.fwa.com/",
+                    "text": "全球顶级数字创意奖项，专注前沿网站、互动体验和创新技术，展示最佳数字项目，是设计与技术结合的风向标。",
+                    "hashTags": ["设计", "灵感", "创意"],
+                    "customSize": {
+                        "width": 40,
+                        "height": 20
+                    }
+                },
+                {
+                    "siteName": "cssdesignawards",
+                    "siteUrl": "https://www.cssdesignawards.com/",
+                    "text": "聚焦 CSS 和前端技术的网页设计奖项，展示全球最佳 UI/UX 作品，强调创新视觉和交互体验，适合设计师和开发者学习交流。",
+                    "hashTags": ["设计", "灵感", "创意"]
+                }
+                
+            ]
+        },
+        {
+            "areaName": "创意灵感",
+            "folderName": "design-inspiration",
+            "areaSites": [
+                {
+                    "siteName": "pintrest",
+                    "siteUrl": "https://www.pintrest.com/",
+                    "text": "图片社交平台，用户可以收集、分享和发现灵感，涵盖设计、家居、时尚、艺术等多个领域，适合创意人士寻找视觉灵感和趋势。",
+                    "hashTags": ["审美", "作品", "灵感"]
+                },
+                {
+                    "siteName": "godly",
+                    "siteUrl": "https://www.godly.com/",
+                    "text": "精选高质量网页设计作品，强调创新创意和优秀 UI/UX 设计，为设计师和开发者提供灵感，适合关注现代网页趋势的人士。",
+                    "hashTags": ["审美", "作品", "灵感"]
+                },
+                {
+                    "siteName": "landbook",
+                    "siteUrl": "https://landbook.io/",
+                    "text": "网页设计灵感库，精选优秀网站案例，涵盖不同风格和行业，专注现代美学与用户体验，适合寻找视觉设计和交互灵感。",
+                    "hashTags": ["设计", "灵感", "创意"]
+                }
+                
+            ]
+        }
+    ]
+   },
+   {
+    "menuName": "创意工具",
+    "data": [
+        {
+            "areaName": "产品设计",
+            "folderName": "product-tool",
+            "areaSites": [
+                {
+                    "siteName": "figma",
+                    "siteUrl": "https://www.figma.com/",
+                    "text": "专业的在线UI设计和原型设计工具，支持实时协作和版本控制，是当下最流行的设计协作平台之一。",
+                    "hashTags": ["设计", "产品", "UI"]
+                }
+            ]
+        },
+        {
+            "areaName": "动效交互",
+            "folderName": "interaction-design",
+            "areaSites": [
+                {
+                    "siteName": "rive",
+                    "siteUrl": "https://rive.app/",
+                    "text": "专业的在线UI设计和原型设计工具，支持实时协作和版本控制，是当下最流行的设计协作平台之一。",
+                    "hashTags": ["设计", "产品", "UI"]
+                },
+                {
+                    "siteName": "lottie",
+                    "siteUrl": "https://lottie.github.io/",
+                    "text": "专业的在线UI设计和原型设计工具，支持实时协作和版本控制，是当下最流行的设计协作平台之一。",
+                    "hashTags": ["设计", "产品", "UI"]
+                }
+            ]
+        },
+        {
+            "areaName": "三维创造",
+            "folderName": "three-creative",
+            "areaSites": [
+                {
+                    "siteName": "blender",
+                    "siteUrl": "https://www.blender.org/",
+                    "text": "免费开源的3D创作套件，支持建模、动画、渲染、后期等全流程，是最受欢迎的3D软件之一。",
+                    "hashTags": ["设计", "产品", "3D"]
+                },
+                {
+                    "siteName": "spline",
+                    "siteUrl": "https://spline.design/",
+                    "text": "面向设计师的3D设计工具，让设计师无需编程即可创建3D和WebGL交互体验，特别适合网页3D设计。",
+                    "hashTags": ["设计", "产品", "3D"]
+                }
+            ]
+        },
+        {
+            "areaName": "三维资源",
+            "folderName": "three-resource",
+            "areaSites": [
+                {
+                    "siteName": "sketchfab",
+                    "siteUrl": "https://sketchfab.com/",
+                    "text": "最大的3D模型在线平台之一，提供3D模型展示、购买和分享服务，支持AR/VR预览。",
+                    "hashTags": ["设计", "产品", "3D"]
+                },
+                {
+                    "siteName": "polyhaven",
+                    "siteUrl": "https://polyhaven.com/",
+                    "text": "免费的高质量3D资源库，提供PBR材质、HDRI环境贴图和3D模型，所有资源均可免费商用。",
+                    "hashTags": ["设计", "产品", "3D"]
+                }
+            ]
+        },
+        {
+            "areaName": "快速建站",
+            "folderName": "build-sites",
+            "areaSites": [
+                {
+                    "siteName": "framer",
+                    "siteUrl": "https://www.framer.com/",
+                    "text": "现代化的网站设计和建站平台，无需编码即可创建响应式网站，支持组件系统和丰富的动画效果。",
+                    "hashTags": ["设计", "网站", "建站"]
+                },
+                {
+                    "siteName": "webflow",
+                    "siteUrl": "https://webflow.com/",
+                    "text": "专业的可视化网站建设平台，提供强大的设计工具和CMS系统，可导出干净的代码。",
+                    "hashTags": ["设计", "网站", "建站"]
+                }
+            ]
+        },
+        {
+            "areaName": "WebGL/Shader",
+            "folderName": "web-shader",
+            "areaSites": [
+                {
+                    "siteName": "unicorn",
+                    "siteUrl": "https://unicorn.com/",
+                    "text": "强大的三维创造工具，支持建模、动画、渲染等多种功能，适合设计师和艺术家进行创意表达和视觉设计。",
+                    "hashTags": ["设计", "产品", "3D"]
+                },
+                {
+                    "siteName": "shaderToy",
+                    "siteUrl": "https://www.shadertoy.com/",
+                    "text": "在线Shader编程和分享平台，可创建和探索各种视觉效果，是学习GLSL的重要资源。",
+                    "hashTags": ["开发", "Shader", "图形"]
+                }
+            ]
+        }
+        
+        
+        ]
+   },
+   {
+    "menuName": "开发工具",
+    "data": [
+        {
+            "areaName": "代码编辑器",
+            "folderName": "ides",
+            "areaSites": [
+                {
+                    "siteName": "vscode", 
+                    "siteUrl": "https://code.visualstudio.com/",
+                    "text": "微软推出的跨平台代码编辑器，支持多种编程语言，提供智能代码补全、代码重构等功能，是开发者的得力助手。",
+                    "hashTags": ["开发", "代码", "编辑器"]
+                },
+                {
+                    "siteName": "cursor",
+                    "siteUrl": "https://www.cursor.com/",
+                    "text": "强大的代码编辑器，支持多种编程语言，提供智能代码补全、代码重构等功能，是开发者的得力助手。",
+                    "hashTags": ["开发", "代码", "编辑器"]
+                },
+                {
+                    "siteName": "surfwind",
+                    "siteUrl": "https://surfwind.com/",
+                    "text": "强大的代码编辑器，支持多种编程语言，提供智能代码补全、代码重构等功能，是开发者的得力助手。",
+                    "hashTags": ["开发", "代码", "编辑器"]
+                },
+                {
+                    "siteName": "webstorm",
+                    "siteUrl": "https://www.jetbrains.com/webstorm/",
+                    "text": "JetBrains推出的智能代码编辑器，支持多种编程语言，提供智能代码补全、代码重构等功能，是开发者的得力助手。",
+                    "hashTags": ["开发", "代码", "编辑器"]
+                }
+               
+            ]
+        },
+        {
+            "areaName": "浏览器插件",
+            "folderName": "web-extensions",
+            "areaSites": [
+                {
+                    "siteName": "wappalyzer",
+                    "siteUrl": "https://www.wappalyzer.com/",
+                    "text": "一个浏览器扩展工具，可以快速识别网站使用的技术栈、框架、CMS系统等，是开发者分析网站技术的实用工具。",
+                    "hashTags": ["开发", "代码", "浏览器插件"]
+                }
+            ]
+        }
+    ]
+   },
+   {
+    "menuName": "开发资源",
+    "data": [
+        {
+            "areaName": "动效交互",
+            "folderName": "dev-animation",
+            "areaSites": [
+                {
+                    "siteName": "gsap",
+                    "siteUrl": "https://motion.dev/",
+                    "text": "一个专业的JavaScript动画库，提供丰富的动画效果API，能够轻松创建流畅的网页动画和交互效果。",
+                    "hashTags": ["开发", "代码", "浏览器插件"],
+                    "customSize": {
+                        "width": 40,
+                        "height": 20
+                    }
+                },
+                {
+                    "siteName": "motion",
+                    "siteUrl": "https://motion.dev/",
+                    "text": "前身是framer-motion，一个现代化的动画库，使动画开发变得简单直观。", 
+                    "hashTags": ["开发", "代码", "浏览器插件"]
+                }
+            ]
+        },
+        {
+            "areaName": "三维创意",
+            "folderName": "dev-three",
+            "areaSites": [
+                {
+                    "siteName": "threejs",
+                    "siteUrl": "https://threejs.org/",
+                    "text": "最流行的WebGL 3D渲染库,可以在浏览器中创建复杂的3D场景和动画效果,拥有丰富的文档和活跃的社区支持。",
+                    "hashTags": ["开发", "代码", "3D"]
+                },
+                {
+                    "siteName": "babylonjs",
+                    "siteUrl": "https://www.babylonjs.com/",
+                    "text": "微软开源的3D渲染引擎,提供完整的3D开发工具链,包括编辑器、调试工具等,适合开发3D游戏和交互体验。",
+                    "hashTags": ["开发", "代码", "3D"]
+                },
+                {
+                    "siteName": "orillusion",
+                    "siteUrl": "https://www.orillusion.com/",
+                    "text": "国产WebGPU 3D引擎,基于WebGPU新标准开发,性能优异,提供完整的PBR材质系统和场景编辑器,支持跨平台部署。",
+                    "hashTags": ["开发", "WebGPU", "3D", "国产"]
+                }
+            ]
+        },
+        {
+            "areaName": "二维渲染",
+            "folderName": "dev-2d",
+            "areaSites": [
+                {
+                    "siteName": "pixijs",
+                    "siteUrl": "https://www.pixijs.com/",
+                    "text": "一个快速、灵活的2D渲染引擎，支持WebGL和Canvas渲染，适合开发2D游戏和交互体验。",
+                    "hashTags": ["开发", "代码", "2D"]
+                },
+                {
+                    "siteName": "p5js",
+                    "siteUrl": "https://p5js.org/",
+                    "text": "一个轻量级的HTML5 Canvas库，提供丰富的2D绘图和动画功能，适合开发交互式应用和游戏。",
+                    "hashTags": ["开发", "代码", "2D"]
+                }
+            ]
+        },
+        {
+            "areaName": "数据图表",
+            "folderName": "dev-chart",
+            "areaSites": [
+                {
+                    "siteName": "echarts",
+                    "siteUrl": "https://echarts.apache.org/",
+                    "text": "一个强大的数据可视化库，支持多种图表类型，适合开发数据分析和展示应用。",
+                    "hashTags": ["开发", "代码", "数据图表"]
+                },
+                {
+                    "siteName": "d3js",
+                    "siteUrl": "https://www.chartjs.org/",
+                    "text": "一个强大的JavaScript数据可视化库，通过操作DOM和SVG来创建动态的交互式数据图表，是数据可视化领域的标杆工具。",
+                    "hashTags": ["开发", "代码", "数据图表"]
+                }
+            ]
+        },
+        {
+            "areaName": "UI组件",
+            "folderName": "dev-ui",
+            "areaSites": [
+                {
+                    "siteName": "shadcn-ui",
+                    "siteUrl": "https://ui.shadcn.com/",
+                    "text": "基于Radix UI和Tailwind CSS构建的可重用组件库，提供了可复制粘贴的源代码，让开发者能够完全控制组件的样式和功能。",
+                    "hashTags": ["开发", "代码", "UI组件"]
+                },
+                {
+                    "siteName": "Aceternity UI",
+                    "siteUrl": "https://ui.aceternity.com/",
+                    "text": "一个现代化的UI组件集合，专注于提供独特的动画效果和交互体验，包含了大量精美的动效组件和布局模板。",
+                    "hashTags": ["开发", "代码", "UI组件"]
+                },
+                {
+                    "siteName": "motion primitives",
+                    "siteUrl": "https://motionprimitives.com/",
+                    "text": "专注于动画效果的React组件库，提供了一系列基础动画原语，可以轻松创建流畅的页面过渡和组件动画效果。",
+                    "hashTags": ["开发", "代码", "UI组件"]
+                },
+                {
+                    "siteName": "ReactBits",
+                    "siteUrl": "https://reactbits.dev/",
+                    "text": "一个包含大量可定制React组件的资源库，提供了丰富的交互式示例和完整的源代码，帮助开发者快速构建现代化界面。",
+                    "hashTags": ["开发", "代码", "UI组件"]
+                }
+            ]
+        }
+    ]
+   },
+   {
+    "menuName": "行业先锋",
+    "data": [
+        {
+            "areaName": "创意团队",
+            "folderName": "studio",
+            "areaSites": [
+                {
+                    "siteName": "ACTIVE THEORY",
+                    "siteUrl": "https://activetheory.net/",
+                    "text": "一家专注于创造沉浸式数字体验的创意技术工作室，以其独特的3D交互设计和创新的Web技术实现而闻名。",
+                    "hashTags": ["设计", "开发", "WebGL"],
+                    "nationality": "usa"
+                   
+                },
+                {
+                    "siteName": "Make Me Pulse",
+                    "siteUrl": "https://www.makemepulse.com/",
+                    "text": "一家专注于创造沉浸式数字体验的创意技术工作室，以其独特的3D交互设计和创新的Web技术实现而闻名。",
+                    "hashTags": ["设计", "开发", "WebGL"],
+                    "nationality": "Portugal",
+                    "customSize": {
+                        "width": 40,
+                        "height": 20
+                    }
+                },
+                {
+                    "siteName": "RESN",
+                    "siteUrl": "https://resn.co.nz/",
+                    "text": "一家专注于创造沉浸式数字体验的创意技术工作室，以其独特的3D交互设计和创新的Web技术实现而闻名。",
+                    "hashTags": ["设计", "开发", "WebGL"],
+                    "nationality": "newzealand"
+                }
+            ]
+        },
+        {
+            "areaName": "开发者",
+            "folderName": "developer",
+            "areaSites": [
+                {
+                    "siteName": "Ricardo Cabello",
+                    "siteUrl": "https://mrdoob.com/",
+                    "text": "通常被称为“Mr. doob”，是一位西班牙的创意开发者和程序员，以其在WebGL和Three.js方面的贡献而闻名，他是Three.js 库的创始人",
+                    "hashTags": ["大神", "Threejs", "WebGL"],
+                    "nationality": "spain",
+                    "mediaLinks": {
+                        "xUrl": "https://x.com/mrdoob",
+                        "githubUrl": "https://github.com/mrdoob"
+                    }
+                },
+                {
+                    "siteName": "Aristide Benoist",
+                    "siteUrl": "https://aristidebenoist.com/",
+                    "text": "一位法国的前端开发者和创意技术专家，专注于 WebGL、Three.js 和交互式网页设计,其在 WebGL 和 Three.js 领域的创新项目而闻名",
+                    "hashTags": ["大神", "Threejs", "WebGL"],
+                    "nationality": "france",
+                    "mediaLinks": {
+                        "xUrl": "https://x.com/AristideBenoist",
+                        "githubUrl": "https://github.com/aristidebenoist"
+                    }
+                },
+                {
+                    "siteName": "Davide Perozzi",
+                    "siteUrl": "https://perozzi.studio/",
+                    "text": "在 WebGL、Three.js 和 交互式网页设计 领域的创新项目而闻名。他的作品通常结合了艺术性和技术性，展示了网页上复杂视觉效果的可能性。",
+                    "hashTags": ["大神", "Threejs", "WebGL"],
+                    "nationality": "italy",
+                    "mediaLinks": {
+                        "xUrl": "https://x.com/davideperozzi1",
+                        "githubUrl": "https://github.com/davideperozzi"
+                    }
+                }
+            ]
+        }
+    ]
+   }
+]
