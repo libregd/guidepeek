@@ -1,0 +1,26 @@
+---
+import { Image } from 'astro:assets';
+
+const importedImages = await Astro.glob('../../assets/imgs/gallery/*.{jpeg,jpg,png,gif}');
+
+---
+
+<div class="h-[300px] mt-24 p-4 flex flex-col gap-6">
+	<div class="font-smile text-4xl">
+        <span>精选</span>
+        <span>*</span>
+    </div>
+    <div class="flex gap-2">
+        {importedImages.map(({default: image}) => (
+        <div class="overflow-hidden rounded-lg shrink-0">
+            <Image 
+                src={image} 
+                alt="画廊图片" 
+                width={80} 
+                height={100}
+                class="object-cover w-full h-full transition-transform hover:scale-110 "
+            />
+        </div>
+    ))}
+    </div>
+</div>
