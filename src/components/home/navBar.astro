@@ -1,0 +1,181 @@
+---
+import siteData from '../../data/siteData.json';
+---
+
+<div class="w-full h-[80px] fixed bottom-0 flex bg-white justify-center items-center z-50">
+    <div id="nav-container" class="flex justify-center items-center  bg-black text-white text-xs rounded-lg overflow-hidden z-0 relative">
+        <div id="nav-item-1" class="w-[76px] h-[50px] flex justify-center text-black items-center z-10" data-target="header-page">
+            {siteData[0].menuName}
+        </div>
+        <div id="nav-item-2" class="w-[76px] h-[50px] flex justify-center items-center z-10" data-target={siteData[1].menuId}>
+            {siteData[1].menuName}
+        </div>
+        <div id="nav-item-3" class="w-[76px] h-[50px] flex justify-center items-center z-10" data-target={siteData[2].menuId}>
+            {siteData[2].menuName}
+        </div>
+        <div id="nav-item-4" class="w-[76px] h-[50px] flex justify-center items-center z-10" data-target={siteData[3].menuId}>
+            {siteData[3].menuName}
+        </div>
+        <div id="nav-item-5" class="w-[76px] h-[50px] flex justify-center items-center z-10" data-target={siteData[4].menuId}>
+            {siteData[4].menuName}
+        </div>
+        <div id="move-item" class="w-[76px] h-[50px] bg-white absolute left-0 border border-black rounded-lg z-0">
+        </div>
+    </div>
+</div>
+
+
+
+
+<script>
+    import { gsap } from 'gsap';
+
+    // 页面滚动
+
+
+    document.addEventListener('DOMContentLoaded', () => {
+        const navItems = document.querySelectorAll('[id^="nav-item-"]') as NodeListOf<HTMLElement>;
+        const moveItem = document.getElementById('move-item') as HTMLElement;
+        // 添加一个标志，用于区分点击导航和自然滚动
+        let isNavigating = false;
+        let navigationTimeout: number | null = null;
+        
+        // 设置初始状态
+        const activeItem = document.querySelector('.active') as HTMLElement;
+        if (activeItem) {
+            gsap.set(moveItem, { x: activeItem.offsetLeft });
+        } else {
+            // 如果没有活跃项，默认选中第一个
+            navItems[0].classList.add('active');
+            navItems[0].classList.add('text-black');
+            navItems[0].classList.remove('text-white');
+        }
+        
+        // 点击的导航项页面滚动
+        navItems.forEach(item => {
+            item.addEventListener('click', () => {
+                // 设置导航标志为true
+                isNavigating = true;
+                // 清除之前的定时器
+                if (navigationTimeout) {
+                    clearTimeout(navigationTimeout);
+                }
+                
+                // 使用GSAP动画移动背景元素
+                gsap.to(moveItem, {
+                    x: item.offsetLeft,
+                    duration: 0.3,
+                    ease: "power2.out"
+                });
+                
+                // 重置所有导航项的文字颜色
+                navItems.forEach(navItem => {
+                    navItem.classList.remove('active');
+                    navItem.classList.remove('text-black');
+                    navItem.classList.add('text-white');
+                });
+                
+                // 设置当前点击项的文字颜色为黑色
+                item.classList.add('active');
+                item.classList.add('text-black');
+                item.classList.remove('text-white');
+
+
+               
+                
+                // 滚动到目标区域
+                const targetId = item.getAttribute('data-target');
+                if (targetId) {
+                    const targetElement = document.getElementById(targetId);
+                    console.log(targetElement);
+                    if (targetElement) {
+                        // 使用平滑滚动效果
+                        // targetElement.scrollIntoView({ 
+                        //     behavior: 'smooth',
+                        //     block: 'start'  // 可以是 'start', 'center', 'end', 或 'nearest'
+                        // });
+                        
+                        // body元素是滚动的容器 所以要通过它来调用scrollTo方法才可以
+                        document.body.scrollTo({
+                            top: targetElement.offsetTop - 80 ,
+                            behavior: 'smooth'
+                        });
+                        
+                        // 设置一个延时，等滚动动画完成后再允许滚动监听生效
+                        navigationTimeout = setTimeout(() => {
+                            isNavigating = false;
+                        }, 1000); // 假设滚动动画在1秒内完成
+                    }
+                }
+            });
+        });
+
+
+
+        // 页面滚动到一定距离，navBar自动进行变化
+        document.body.addEventListener('scroll', () => {
+            // 如果是通过点击导航项触发的滚动，则不执行自动切换
+            if (isNavigating) return;
+            
+            const scrollY = document.body.scrollTop;
+            
+            // 定义类型接口
+            interface Section {
+                id: string;
+                element: HTMLElement;
+                navItem: HTMLElement;
+            }
+            
+            // 获取所有可能的目标区域
+            const sections: Section[] = [];
+            navItems.forEach(item => {
+                const targetId = item.getAttribute('data-target');
+                if (targetId) {
+                    const targetElement = document.getElementById(targetId);
+                    if (targetElement) {
+                        sections.push({
+                            id: targetId,
+                            element: targetElement,
+                            navItem: item
+                        });
+                    }
+                }
+            });
+            
+            // 根据滚动位置确定当前区域
+            let currentSection = null;
+            for (const section of sections) {
+                const sectionTop = section.element.offsetTop - 100; // 偏移量调整
+                const sectionBottom = sectionTop + section.element.offsetHeight;
+                
+                if (scrollY >= sectionTop && scrollY < sectionBottom) {
+                    currentSection = section;
+                    break;
+                }
+            }
+            
+            // 如果找到当前区域，更新导航栏状态
+            if (currentSection) {
+                // 重置所有导航项的文字颜色
+                navItems.forEach(navItem => {
+                    navItem.classList.remove('active');
+                    navItem.classList.remove('text-black');
+                    navItem.classList.add('text-white');
+                });
+                
+                // 设置当前区域对应的导航项为活跃状态
+                const activeNavItem = currentSection.navItem;
+                activeNavItem.classList.add('active');
+                activeNavItem.classList.add('text-black');
+                activeNavItem.classList.remove('text-white');
+                
+                // 移动背景元素
+                gsap.to(moveItem, {
+                    x: activeNavItem.offsetLeft,
+                    duration: 0.3,
+                    ease: "power2.out"
+                });
+            }
+        });
+    });
+</script>

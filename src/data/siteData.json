@@ -1,6 +1,7 @@
 [
    {
     "menuName": "优秀作品",
+    "menuId": "section-1",
     "data": [
         {
             "areaName": "设计师社区",
@@ -78,6 +79,7 @@
    },
    {
     "menuName": "创意工具",
+    "menuId": "section-2",
     "data": [
         {
             "areaName": "产品设计",
@@ -187,6 +189,7 @@
    },
    {
     "menuName": "开发工具",
+    "menuId": "section-3",
     "data": [
         {
             "areaName": "代码编辑器",
@@ -235,6 +238,7 @@
    },
    {
     "menuName": "开发资源",
+    "menuId": "section-4",
     "data": [
         {
             "areaName": "动效交互",
@@ -352,6 +356,7 @@
    },
    {
     "menuName": "行业先锋",
+    "menuId": "section-5",
     "data": [
         {
             "areaName": "创意团队",

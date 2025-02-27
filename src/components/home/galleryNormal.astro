@@ -5,22 +5,103 @@ const importedImages = await Astro.glob('../../assets/imgs/gallery/*.{jpeg,jpg,p
 
 ---
 
-<div class="h-[300px] mt-24 p-4 flex flex-col gap-6">
-	<div class="font-smile text-4xl">
+<div id="header-page" class="h-[400px] mt-20 p-4 flex flex-col gap-6 mb-12 shrink-0">
+	<div id="title" class="font-smile text-[44px] dark:text-white">
         <span>精选</span>
         <span>*</span>
     </div>
-    <div class="flex gap-2">
-        {importedImages.map(({default: image}) => (
-        <div class="overflow-hidden rounded-lg shrink-0">
+    <div id="galleryContainer" class="gallery-container  grid grid-cols-4 grid-rows-3 h-full gap-3">
+        <div class="w-full h-full overflow-hidden rounded-lg" style="grid-column: 1; grid-row: 3;">
             <Image 
-                src={image} 
+                src={importedImages[0].default} 
                 alt="画廊图片" 
-                width={80} 
-                height={100}
-                class="object-cover w-full h-full transition-transform hover:scale-110 "
+                width={500} 
+                height={500} 
+                class="w-full h-full object-cover"
             />
         </div>
-    ))}
+        <div class="w-full h-full overflow-hidden rounded-lg" style="grid-column: 2 / span 2; grid-row: 3;">
+            <Image 
+                src={importedImages[1].default} 
+                alt="画廊图片" 
+                width={500} 
+                height={500} 
+                class="w-full h-full object-cover"
+            />
+        </div>
+        <div class="w-full h-full overflow-hidden rounded-lg z-10" style="grid-column: 3; grid-row:1;">
+            <Image 
+                src={importedImages[2].default} 
+                alt="画廊图片" 
+                width={500} 
+                height={500} 
+                class="w-full h-full object-cover"
+            />
+        </div>
+        <!-- <div style="grid-column: 3; grid-row:1;">
+            <div class="w-full h-full border-2 border-black rounded-lg translate-x-[-10px] translate-y-[-10px]"></div>
+        </div> -->
+        <div class="w-full h-full overflow-hidden rounded-lg" style="grid-column: 2; grid-row:2;">
+            <Image 
+                src={importedImages[3].default} 
+                alt="画廊图片" 
+                width={500} 
+                height={500} 
+                class="w-full h-full object-cover"
+            />
+        </div>
+        <div class="w-full h-full overflow-hidden rounded-lg" style="grid-column: 4; grid-row:2;">
+            <Image 
+                src={importedImages[4].default} 
+                alt="画廊图片" 
+                width={500} 
+                height={500} 
+                class="w-full h-full object-cover"
+            />
+        </div>
+        <div class="w-full h-full overflow-hidden rounded-lg" style="grid-column: 3; grid-row:2;">
+            <Image 
+                src={importedImages[5].default} 
+                alt="画廊图片" 
+                width={500} 
+                height={500} 
+                class="w-full h-full object-cover"
+            />
+        </div>
+        <div class="w-full h-full overflow-hidden rounded-lg" style="grid-column: 4; grid-row:3;">
+            <Image 
+                src={importedImages[6].default} 
+                alt="画廊图片" 
+                width={500} 
+                height={500} 
+                class="w-full h-full object-cover"
+            />
+        </div>
+        <div class="w-full h-full overflow-hidden rounded-lg -translate-y-1/2" style="grid-column: 4; grid-row:1;">  
+            <Image 
+                src={importedImages[7].default} 
+                alt="画廊图片" 
+                width={500} 
+                height={500} 
+                class="w-full h-full object-cover"
+            />  
+        </div>
+        <div class="font-smile text-lg self-center -translate-y-1/2 dark:text-white" style="grid-column: 1; grid-row:2;">
+            <div class="flex flex-col">
+                <span>Make</span>
+                <span>Web</span>
+            </div>
+            <div class="h-[100px] w-[2px] bg-black dark:bg-white "></div>
+            <span class="whitespace-nowrap">
+            Amazing
+            </span>
+        </div>
     </div>
 </div>
+
+
+<script>
+ 
+
+
+</script>

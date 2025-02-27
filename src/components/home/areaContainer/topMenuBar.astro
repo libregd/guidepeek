@@ -3,12 +3,13 @@ import SlashIcon from './smallComponents/SlashIcon.astro';
 
 interface TopMenuBarProps {
     menuName: string;
+    sectionName: string;
 }
 
-const { menuName } = Astro.props;
+const { menuName, sectionName } = Astro.props;
 ---
 
-<div class=" dark:text-white sticky top-[81px] z-10 backdrop-blur-sm bg-white/80 dark:bg-black/70 py-2 w-full ">
+<div id={sectionName} class=" dark:text-white sticky top-[81px] z-10 backdrop-blur-sm bg-white/80 dark:bg-black/70 py-2 w-full ">
 
   
     <div class="flex items-center gap-[3px] ">
