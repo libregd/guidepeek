@@ -5,13 +5,23 @@ const importedImages = await Astro.glob('../../assets/imgs/gallery/*.{jpeg,jpg,p
 
 ---
 
-<div id="header-page" class="h-[400px] mt-20 p-4 flex flex-col gap-6 mb-12 shrink-0 border">
-	<div id="title" class="font-smile text-[44px] dark:text-white">
+<div id="header-page" class=" mt-24 p-4 flex flex-col gap-6  shrink-0 sm:gap-20 w-full relative">
+	<div id="title" class="font-smile text-[44px] dark:text-white ">
         <span>精选</span>
         <span>*</span>
     </div>
-    <div id="galleryContainer" class="gallery-container  grid grid-cols-4 grid-rows-3 h-full gap-3">
-        <div class="w-full h-full overflow-hidden rounded-lg" style="grid-column: 1; grid-row: 3;">
+    <div class="hidden font-smile text-xl self-center  dark:text-white absolute left-4 top-60 md:block">
+        <div class="flex flex-col">
+            <span>Make</span>
+            <span>Web</span>
+        </div>
+        <div class="h-[100px] w-[2px] bg-black dark:bg-white "></div>
+        <span class="whitespace-nowrap">
+        Amazing
+        </span>
+    </div>
+    <div id="galleryContainer" class="gallery-container  grid grid-cols-4 grid-rows-3 h-[500px] gap-3 md:self-end md:w-[600px] lg:w-[700px] xl:w-[800px]">
+        <div class="w-full h-full overflow-hidden rounded-lg col-start-1 row-start-3">
             <Image 
                 src={importedImages[0].default} 
                 alt="画廊图片" 
@@ -20,7 +30,7 @@ const importedImages = await Astro.glob('../../assets/imgs/gallery/*.{jpeg,jpg,p
                 class="w-full h-full object-cover"
             />
         </div>
-        <div class="w-full h-full overflow-hidden rounded-lg" style="grid-column: 2 / span 2; grid-row: 3;">
+        <div class="w-full h-full overflow-hidden rounded-lg col-start-2 col-end-4 row-start-3">
             <Image 
                 src={importedImages[1].default} 
                 alt="画廊图片" 
@@ -29,7 +39,7 @@ const importedImages = await Astro.glob('../../assets/imgs/gallery/*.{jpeg,jpg,p
                 class="w-full h-full object-cover"
             />
         </div>
-        <div class="w-full h-full overflow-hidden rounded-lg z-10" style="grid-column: 3; grid-row:1;">
+        <div class="w-full h-full overflow-hidden rounded-lg col-start-3 row-start-1">
             <Image 
                 src={importedImages[2].default} 
                 alt="画廊图片" 
@@ -41,7 +51,7 @@ const importedImages = await Astro.glob('../../assets/imgs/gallery/*.{jpeg,jpg,p
         <!-- <div style="grid-column: 3; grid-row:1;">
             <div class="w-full h-full border-2 border-black rounded-lg translate-x-[-10px] translate-y-[-10px]"></div>
         </div> -->
-        <div class="w-full h-full overflow-hidden rounded-lg" style="grid-column: 2; grid-row:2;">
+        <div class="w-full h-full overflow-hidden rounded-lg col-start-2 row-start-2">
             <Image 
                 src={importedImages[3].default} 
                 alt="画廊图片" 
@@ -50,7 +60,7 @@ const importedImages = await Astro.glob('../../assets/imgs/gallery/*.{jpeg,jpg,p
                 class="w-full h-full object-cover"
             />
         </div>
-        <div class="w-full h-full overflow-hidden rounded-lg" style="grid-column: 4; grid-row:2;">
+        <div class="w-full h-full overflow-hidden rounded-lg col-start-4 row-start-2">
             <Image 
                 src={importedImages[4].default} 
                 alt="画廊图片" 
@@ -59,7 +69,7 @@ const importedImages = await Astro.glob('../../assets/imgs/gallery/*.{jpeg,jpg,p
                 class="w-full h-full object-cover"
             />
         </div>
-        <div class="w-full h-full overflow-hidden rounded-lg" style="grid-column: 3; grid-row:2;">
+        <div class="w-full h-full overflow-hidden rounded-lg col-start-3 row-start-2">
             <Image 
                 src={importedImages[5].default} 
                 alt="画廊图片" 
@@ -68,7 +78,7 @@ const importedImages = await Astro.glob('../../assets/imgs/gallery/*.{jpeg,jpg,p
                 class="w-full h-full object-cover"
             />
         </div>
-        <div class="w-full h-full overflow-hidden rounded-lg" style="grid-column: 4; grid-row:3;">
+        <div class="w-full h-full overflow-hidden rounded-lg col-start-4 row-start-3">
             <Image 
                 src={importedImages[6].default} 
                 alt="画廊图片" 
@@ -77,7 +87,7 @@ const importedImages = await Astro.glob('../../assets/imgs/gallery/*.{jpeg,jpg,p
                 class="w-full h-full object-cover"
             />
         </div>
-        <div class="w-full h-full overflow-hidden rounded-lg -translate-y-1/2" style="grid-column: 4; grid-row:1;">  
+        <div class="w-full h-full overflow-hidden rounded-lg col-start-4 row-start-1 -translate-y-1/2">  
             <Image 
                 src={importedImages[7].default} 
                 alt="画廊图片" 
@@ -86,7 +96,7 @@ const importedImages = await Astro.glob('../../assets/imgs/gallery/*.{jpeg,jpg,p
                 class="w-full h-full object-cover"
             />  
         </div>
-        <div class="font-smile text-lg self-center -translate-y-1/2 dark:text-white" style="grid-column: 1; grid-row:2;">
+        <div class="font-smile text-lg self-center -translate-y-1/2 dark:text-white col-start-1 row-start-2 md:hidden">
             <div class="flex flex-col">
                 <span>Make</span>
                 <span>Web</span>
@@ -102,6 +112,29 @@ const importedImages = await Astro.glob('../../assets/imgs/gallery/*.{jpeg,jpg,p
 
 <script>
  
+// 获取画廊容器元素
+const galleryContainer = document.querySelector('.gallery-container') as HTMLElement;
 
+// 设置画廊容器高度的函数
+const setGalleryHeight = () => {
+    if(galleryContainer) {
+        // 获取容器宽度
+        const width = galleryContainer.offsetWidth;
+        const targetHeight = width * 0.9;
+         // 只有当当前高度和目标高度不一致时才更新
+         if (Math.abs(galleryContainer.offsetHeight - targetHeight) > 1) { // 添加1px的误差容忍
+            galleryContainer.style.height = `${targetHeight}px`;
+        }
+    }
+}
+
+// 页面加载时设置高度
+document.addEventListener('DOMContentLoaded', setGalleryHeight);
+
+// 监听窗口resize事件
+window.addEventListener('resize', () => {
+    // 使用requestAnimationFrame优化性能
+    requestAnimationFrame(setGalleryHeight);
+});
 
 </script>
