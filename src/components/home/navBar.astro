@@ -2,9 +2,9 @@
 import siteData from '../../data/siteData.json';
 ---
 
-<div class="w-full h-[80px] fixed bottom-0 flex bg-white justify-center items-center z-50">
-    <div id="nav-container" class="flex justify-center items-center  bg-black text-white text-xs rounded-lg overflow-hidden z-0 relative">
-        <div id="nav-item-1" class="w-[76px] h-[50px] flex justify-center text-black items-center z-10" data-target="header-page">
+<div class="w-full h-[80px] fixed bottom-0 flex justify-center items-center z-50">
+    <div id="nav-container" class="flex justify-center items-center  bg-black text-white text-xs rounded-lg overflow-hidden z-0 relative border border-gray-800">
+        <div id="nav-item-1" class="w-[76px] h-[50px] flex justify-center text-black items-center z-10" data-target={siteData[0].menuId}>
             {siteData[0].menuName}
         </div>
         <div id="nav-item-2" class="w-[76px] h-[50px] flex justify-center items-center z-10" data-target={siteData[1].menuId}>
@@ -19,7 +19,7 @@ import siteData from '../../data/siteData.json';
         <div id="nav-item-5" class="w-[76px] h-[50px] flex justify-center items-center z-10" data-target={siteData[4].menuId}>
             {siteData[4].menuName}
         </div>
-        <div id="move-item" class="w-[76px] h-[50px] bg-white absolute left-0 border border-black rounded-lg z-0">
+        <div id="move-item" class="w-[76px] h-[50px] bg-white absolute left-0 border border-black rounded-lg z-0 ">
         </div>
     </div>
 </div>
@@ -84,8 +84,12 @@ import siteData from '../../data/siteData.json';
                
                 
                 // 滚动到目标区域
-                const targetId = item.getAttribute('data-target');
+                let targetId = item.getAttribute('data-target');
                 if (targetId) {
+                    // 如果targetId是section-1，则targetId为header-page 因为这样点击操作才能让页面滚动到最上面
+                    if(targetId == 'section-1'){
+                        targetId = 'header-page'
+                    }
                     const targetElement = document.getElementById(targetId);
                     console.log(targetElement);
                     if (targetElement) {
