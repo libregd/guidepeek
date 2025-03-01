@@ -19,19 +19,16 @@ interface AreaContainerProps {
 const { areaName, folderName, areaSites=[] } = Astro.props;
 ---
 
-<div class="flex flex-col gap-2 px-4">
-    <div class="flex items-center justify-between">
-        <span class="text-[16px] tracking-wider text-black/50 dark:text-white/80">{areaName}</span>
-        <!-- <div class="flex items-center gap-2">
-            <div class="w-[30px] h-[1px] bg-black/20"></div>
-            <span class="font-opticianSans text-xl">{areaSites.length}</span>
-        </div> -->
+<div class="flex flex-col gap-2 px-4 xl:flex-row  xl:gap-10 xl:px-0">
+    <div class="flex items-center justify-between xl:self-start xl:w-[200px]  shrink-0">
+        <span class="text-[16px] xl:text-[18px] tracking-wider text-black/50 dark:text-white/80 xl:text-nowrap xl:font-light">{areaName}</span>
+
     </div>
     <div class="flex gap-4 ">
-        <div class=" self-stretch py-2">
+        <div class=" self-stretch py-2 xl:hidden">
             <div class="w-[1px] h-full rounded-full bg-black/10"></div>
         </div>
-        <div class="flex flex-col gap-4">
+        <div class="grid grid-cols-1 xl:grid-cols-2 gap-6 xl:gap-20">
             {areaSites.map((site: any) => (
                 <OneItem siteName={site.siteName} siteUrl={site.siteUrl} text={site.text} hashTags={site.hashTags} customSize={site.customSize} folderName={folderName}  nationality={site.nationality} mediaLinks={site.mediaLinks} />
             ))}

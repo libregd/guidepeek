@@ -51,14 +51,12 @@ const nationToFlag: Record<string, string> = {
 
 const flag = nationToFlag[nation.toLowerCase()] || '🏳️'; // 如果找不到对应国家，显示白旗
 ---
+  <span class="nation-flag text-[20px] xl:text-2xl cursor-default" title={nation}>
+    {flag}
+  </span>
 
-<span class="nation-flag" title={nation}>
-  {flag}
-</span>
 
 <style>
-  .nation-flag {
-    font-size: 1.2em;
-    cursor: help;
-  }
-</style>
+
+<style>
+

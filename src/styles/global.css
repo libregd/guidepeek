@@ -31,6 +31,14 @@
     --font-smile: "smile", "sans-serif"; 
     --font-openSans: "open-sans", "sans-serif"; 
     --font-opticianSans: "optician-sans", "sans-serif"; 
+
+    /* 动画 */
+    --animate-blink: blink 1s ease-in-out infinite;
+    @keyframes blink {
+        0% { opacity: 1; }
+        50% { opacity: 0; }
+        100% { opacity: 1; }
+    }
   }
 
 @custom-variant dark (&:where(.dark, .dark *));

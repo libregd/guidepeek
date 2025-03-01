@@ -27,7 +27,7 @@ interface MenuContainerProps {
 const { menuData } = Astro.props;
 ---
 
-<div class="flex flex-col gap-6  ">
+<div class="flex flex-col gap-6 xl:gap-30 ">
     <TopMenuBar menuName={menuData.menuName} sectionName={menuData.menuId} />
     {menuData.data.map((area: any) => (
         <AreaContainer areaName={area.areaName} folderName={area.folderName} areaSites={area.areaSites} />

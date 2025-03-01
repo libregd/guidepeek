@@ -14,18 +14,18 @@ const { menuName, sectionName } = Astro.props;
   
     <div class="flex items-center gap-[3px] ">
       <div class="flex items-center ">
-        <div class="w-5 h-[2px] bg-black "></div>
+        <div class="w-5 h-[2px] bg-black xl:hidden"></div>
         <div class="shrink-0 translate-x-[-2px]">
           <SlashIcon />
         </div>
       </div>
     
-      <span class="font-bold text-[16px]">{menuName}</span>
+      <span class="font-bold text-[16px] xl:text-[20px] xl:font-normal">{menuName}</span>
       <div class="items-center flex grow">
         <div class="shrink-0 translate-x-[2px]">
           <SlashIcon />
         </div>
-        <div class=" w-full h-[2px] bg-black "></div>
+        <div class=" w-full h-[2px] bg-black xl:hidden"></div>
       </div>
     </div>
  

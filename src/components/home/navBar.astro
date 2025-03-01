@@ -2,24 +2,24 @@
 import siteData from '../../data/siteData.json';
 ---
 
-<div class="w-full h-[80px] fixed bottom-0 flex justify-center items-center z-50">
-    <div id="nav-container" class="flex justify-center items-center  bg-black text-white text-xs rounded-lg overflow-hidden z-0 relative border border-gray-800">
-        <div id="nav-item-1" class="w-[76px] h-[50px] flex justify-center text-black items-center z-10" data-target={siteData[0].menuId}>
+<div class="w-full h-[80px] fixed bottom-0 left-0 flex justify-center items-center z-50">
+    <div id="nav-container" class="flex justify-center items-center  bg-black cursor-pointer text-white text-xs xl:text-[16px] xl:font-light rounded-lg overflow-hidden z-0 relative border border-gray-800">
+        <div id="nav-item-1" class="w-[76px] h-[50px] xl:w-[100px] xl:h-[60px] flex justify-center text-black items-center z-10" data-target={siteData[0].menuId}>
             {siteData[0].menuName}
         </div>
-        <div id="nav-item-2" class="w-[76px] h-[50px] flex justify-center items-center z-10" data-target={siteData[1].menuId}>
+        <div id="nav-item-2" class="w-[76px] h-[50px] xl:w-[100px] xl:h-[60px] flex justify-center items-center z-10" data-target={siteData[1].menuId}>
             {siteData[1].menuName}
         </div>
-        <div id="nav-item-3" class="w-[76px] h-[50px] flex justify-center items-center z-10" data-target={siteData[2].menuId}>
+        <div id="nav-item-3" class="w-[76px] h-[50px] xl:w-[100px] xl:h-[60px] flex justify-center items-center z-10" data-target={siteData[2].menuId}>
             {siteData[2].menuName}
         </div>
-        <div id="nav-item-4" class="w-[76px] h-[50px] flex justify-center items-center z-10" data-target={siteData[3].menuId}>
+        <div id="nav-item-4" class="w-[76px] h-[50px] xl:w-[100px] xl:h-[60px] flex justify-center items-center z-10" data-target={siteData[3].menuId}>
             {siteData[3].menuName}
         </div>
-        <div id="nav-item-5" class="w-[76px] h-[50px] flex justify-center items-center z-10" data-target={siteData[4].menuId}>
+        <div id="nav-item-5" class="w-[76px] h-[50px] xl:w-[100px] xl:h-[60px] flex justify-center items-center z-10" data-target={siteData[4].menuId}>
             {siteData[4].menuName}
         </div>
-        <div id="move-item" class="w-[76px] h-[50px] bg-white absolute left-0 border border-black rounded-lg z-0 ">
+        <div id="move-item" class="w-[76px] h-[50px] xl:w-[100px] xl:h-[60px]   bg-white absolute left-0 border border-black rounded-lg z-0 ">
         </div>
     </div>
 </div>
