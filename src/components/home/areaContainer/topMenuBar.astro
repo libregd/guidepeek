@@ -9,12 +9,12 @@ interface TopMenuBarProps {
 const { menuName, sectionName } = Astro.props;
 ---
 
-<div id={sectionName} class=" dark:text-white sticky top-[81px] z-10 backdrop-blur-sm bg-white/80 dark:bg-black/70 py-2 w-full ">
+<div id={sectionName} class=" dark:text-white sticky xl:top-[58px] top-[38px] z-10 backdrop-blur-sm bg-white/80 dark:bg-black/70 py-2 w-full xl:px-4">
 
   
     <div class="flex items-center gap-[3px] ">
       <div class="flex items-center ">
-        <div class="w-5 h-[2px] bg-black xl:hidden"></div>
+        <div class="w-5 h-[2px] bg-black xl:hidden "></div>
         <div class="shrink-0 translate-x-[-2px]">
           <SlashIcon />
         </div>

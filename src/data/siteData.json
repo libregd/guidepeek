@@ -32,7 +32,7 @@
                     "hashTags": ["设计", "灵感", "创意"]
                 },
                 {
-                    "siteName": "fwa",
+                    "siteName": "FWA",
                     "siteUrl": "https://www.fwa.com/",
                     "text": "创立于2000年的全球顶级数字创意奖项，专注于评选最具创新性的网站和数字项目。特别关注前沿的交互设计、动画效果和技术实现。平台提供深入的项目分析，是了解数字创意发展趋势的重要窗口。",
                     "hashTags": ["设计", "灵感", "创意"],
@@ -42,7 +42,7 @@
                     }
                 },
                 {
-                    "siteName": "cssdesignawards",
+                    "siteName": "CSSDesignawards",
                     "siteUrl": "https://www.cssdesignawards.com/",
                     "text": "专注于CSS和前端技术创新的网页设计奖项，重点关注网站的技术实现和用户体验。评选内容包括响应式设计、动画效果和代码质量等。获奖作品展示了前端技术的创新应用，是开发者和设计师的学习资源。",
                     "hashTags": ["设计", "灵感", "创意"]
@@ -249,7 +249,7 @@
             "folderName": "dev-animation",
             "areaSites": [
                 {
-                    "siteName": "gsap",
+                    "siteName": "GSAP",
                     "siteUrl": "https://motion.dev/",
                     "text": "专业级的JavaScript动画库，提供强大的动画控制能力。支持DOM元素、SVG、Canvas等多种动画对象，性能优异且兼容性好。提供时间轴、路径动画等高级功能，是创建复杂网页动画效果的最佳选择。",
                     "hashTags": ["开发", "代码", "浏览器插件"],
@@ -368,6 +368,20 @@
             "folderName": "studio",
             "areaSites": [
                 {
+                    "siteName": "Immersive Garden",
+                    "siteUrl": "https://immersive-g.com/",
+                    "text": "法国顶尖创意工作室，专注于网页设计、3D交互和沉浸式体验开发。擅长运用WebGL技术打造独特的数字作品，多次获得Awwwards等国际大奖。以创新的交互设计和精湛的技术实现闻名业界。",
+                    "hashTags": ["设计", "开发", "WebGL"],
+                    "nationality": "france"
+                },
+                {
+                    "siteName": "Locomotive",
+                    "siteUrl": "https://locomotive.ca/en",
+                    "text": "加拿大知名创意工作室，专注于打造高品质的数字体验和网站设计。擅长将艺术创意与前沿技术相结合，作品优雅流畅，多次获得国际设计大奖。在网页动画和交互设计领域有重要影响力。",
+                    "hashTags": ["设计", "开发", "WebGL"],
+                    "nationality": "uk"
+                },
+                {
                     "siteName": "ACTIVE THEORY",
                     "siteUrl": "https://activetheory.net/",
                     "text": "位于美国的顶级创意技术工作室，专注于创造突破性的数字体验。以精湛的3D交互设计和创新的Web技术实现闻名，作品经常获得国际大奖。服务全球知名品牌，在数字创意领域具有重要影响力。",
@@ -392,6 +406,13 @@
                     "text": "来自新西兰的创新数字工作室，以实验性的网页设计和独特的交互创意著称。擅长将艺术创意与技术创新完美融合，创造令人惊叹的数字体验。多次获得国际设计大奖，影响力遍及全球。",
                     "hashTags": ["设计", "开发", "WebGL"],
                     "nationality": "newzealand"
+                },
+                {
+                    "siteName": "lusion",
+                    "siteUrl": "https://lusion.co/",
+                    "text": "Lusion 是一家位于 英国 的创意工作室，专注于 实时 3D 互动、WebGL、沉浸式体验，他们的作品在 Awwwards、FWA、CSSDA 等评选中多次获奖，被认为是 WebGL 交互设计的顶级团队之一",
+                    "hashTags": ["设计", "开发", "WebGL"],
+                    "nationality": "uk"
                 }
             ]
         },
@@ -430,6 +451,39 @@
                     "mediaLinks": {
                         "xUrl": "https://x.com/davideperozzi1",
                         "githubUrl": "https://github.com/davideperozzi"
+                    }
+                },
+                {
+                    "siteName": "Antoine Wodniack",
+                    "siteUrl": "https://wodniack.dev/",
+                    "text": "一位来自法国的自由职业创意开发者，与各类机构和设计师合作，致力于打造令人难忘的用户体验，并为其作品增添精妙的动画效果。 他曾创立 Waaark 和 incredibles.dev 等平台，累计参与超过 140 个项目。",
+                    "hashTags": ["大神", "Threejs", "WebGL"],
+                    "nationality": "france",
+                    "mediaLinks": {
+                        "xUrl": "https://x.com/AntoineW",
+                        "githubUrl": "https://github.com/AntoineW"
+                    }
+                },
+                {
+                    "siteName": "David Li",
+                    "siteUrl": "https://david.li/",
+                    "text": "一位极具创造力的开发者，擅长将人工智能（AI）、Web交互、音乐和视觉艺术融为一体。他的作品多为实验性质，尤其在机器学习与声音生成领域有独特见解。其个人网站展示了大量令人惊叹的创意项目，体现了技术与艺术的完美结合。",
+                    "hashTags": ["设计", "开发", "WebGL"],
+                    "nationality": "uk",
+                    "mediaLinks": {
+                        "xUrl": "https://x.com/daviddotli",
+                        "githubUrl": "https://github.com/dli"
+                    }
+                },
+                {
+                    "siteName": "Bruno Simon",
+                    "siteUrl": "https://bruno-simon.com/",
+                    "text": "法国知名创意开发者，Three.js课程创作者。以其独特的3D交互作品闻名，个人网站以驾驶小汽车探索3D世界的创意形式展示作品集。现任Threejs Journey创始人，致力于3D网页技术的教育推广，培养了大量优秀的WebGL开发者。",
+                    "hashTags": ["设计", "开发", "WebGL"],
+                    "nationality": "france",
+                    "mediaLinks": {
+                        "xUrl": "https://x.com/bruno_simon",
+                        "githubUrl": "https://github.com/brunosimon"
                     }
                 }
             ]
