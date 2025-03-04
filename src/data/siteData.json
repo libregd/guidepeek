@@ -407,7 +407,11 @@
                     "siteName": "GSAP",
                     "siteUrl": "https://motion.dev/",
                     "text": "专业级的JavaScript动画库，提供强大的动画控制能力。支持DOM元素、SVG、Canvas等多种动画对象，性能优异且兼容性好。提供时间轴、路径动画等高级功能，是创建复杂网页动画效果的最佳选择。",
-                    "hashTags": [ "时间线动画", "高性能", "动效控制"]
+                    "hashTags": [ "时间线动画", "高性能", "动效控制"],
+                    "customSize":{
+                        "width":40,
+                        "height":20
+                    }
                 },
                 {
                     "siteName": "motion",
