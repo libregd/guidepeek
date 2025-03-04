@@ -23,7 +23,6 @@ interface OneItemProps {
 const { siteName, siteUrl, text, folderName , hashTags, customSize, nationality, mediaLinks } = Astro.props;
 
 // 动态导入图片
-console.log(folderName);
 const webLogo = await import(`../../../assets/imgs/webLogos/${folderName}/${siteName}.png`);
 
 ---
