@@ -1,5 +1,6 @@
 ---
-
+import {Image} from "astro:assets"
+import statue from "../../assets/imgs/other/statue.png"
 ---
 
 <div id="header-page" class="flex flex-col  xl:mt-24 mt-10 relative p-4 xl:tracking-[4px] text-black dark:text-white">
@@ -9,8 +10,37 @@
         <span class="font-smile xl:text-[128px] text-[44px] xl:whitespace-pre-line">
             Amazing</span>
     <span id="line-cursor" class="absolute bottom-4 right-0 xl:text-[128px] text-[32px] animate-blink">｜</span>
+            <Image src={statue} alt="logo" width={300} class="absolute top-0 right-4 xl:border-6 border-4 xl:w-[300px] w-[100px]" id="parallax-statue" />
 </div>
 
 <style>
 
 </style>
+
+
+<script>
+  import { gsap } from "gsap";
+  import { ScrollTrigger } from "gsap/ScrollTrigger";
+  
+  // 注册ScrollTrigger插件
+  gsap.registerPlugin(ScrollTrigger);
+  
+  document.addEventListener('DOMContentLoaded', () => {
+    const statue = document.getElementById('parallax-statue');
+
+    // 创建视差效果
+    gsap.to(statue, {
+      y: 200, // 向下移动的距离，可以根据需要调整
+      ease: "none",
+      scrollTrigger: {
+        trigger: statue,
+        start: "top", 
+        end: "600", 
+        scrub: 0.5, // 平滑跟随滚动，数值越小越接近实时，越大越有延迟感
+        preventOverlaps: true
+     
+        // markers: true, // 调试用，可以看到触发点
+      }
+    });
+  });
+</script>

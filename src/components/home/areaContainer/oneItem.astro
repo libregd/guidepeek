@@ -49,16 +49,19 @@ const webLogo = await import(`../../../assets/imgs/webLogos/${folderName}/${site
             </div>
         </a>
         <div class="flex items-center gap-6">
-            <svg width="19" height="16" viewBox="0 0 19 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <!-- 收藏按钮 -->
+            <!-- <svg width="19" height="16" viewBox="0 0 19 16" fill="none" xmlns="http://www.w3.org/2000/svg">
                 <path d="M15.9613 9.11623C17.6396 7.43798 17.6396 4.71701 15.9613 3.03876C14.2831 1.36052 11.5621 1.36052 9.88384 3.03876L9.4541 3.46851" stroke="#BDBDBD"/>
                 <path d="M10.6596 4.58204L9.11621 3.03867C7.43797 1.36043 4.71699 1.36043 3.03875 3.03867C1.3605 4.71692 1.3605 7.43789 3.03875 9.11614L9.11621 15.1936" stroke="#BDBDBD"/>
                 <path d="M10 12H16" stroke="#BDBDBD"/>
                 <path d="M13 9V15" stroke="#BDBDBD"/>
-            </svg>
-            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <path fill-rule="evenodd" clip-rule="evenodd" d="M3 4H2C0.895431 4 0 4.89543 0 6V14C0 15.1046 0.895431 16 2 16H10C11.1046 16 12 15.1046 12 14V13H11V14C11 14.5523 10.5523 15 10 15H2C1.44772 15 1 14.5523 1 14V6C1 5.44772 1.44772 5 2 5H3V4Z" fill="#BDBDBD"/>
-                <rect x="4.5" y="0.5" width="11" height="11" rx="1.5" stroke="#BDBDBD"/>
-            </svg>
+            </svg> -->
+            <div data-url={siteUrl} class="copy-btn cursor-pointer opacity-30 hover:opacity-100 transition-opacity duration-300">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path fill-rule="evenodd" clip-rule="evenodd" d="M3 4H2C0.895431 4 0 4.89543 0 6V14C0 15.1046 0.895431 16 2 16H10C11.1046 16 12 15.1046 12 14V13H11V14C11 14.5523 10.5523 15 10 15H2C1.44772 15 1 14.5523 1 14V6C1 5.44772 1.44772 5 2 5H3V4Z" fill="currentColor"/>
+                    <rect x="4.5" y="0.5" width="11" height="11" rx="1.5" stroke="currentColor"/>
+                </svg>
+            </div>
               
         </div>
     </div>
@@ -84,3 +87,39 @@ const webLogo = await import(`../../../assets/imgs/webLogos/${folderName}/${site
 </div>
 
 
+
+
+<script>
+    import { gsap } from "gsap";
+
+
+    window.addEventListener('DOMContentLoaded', () => {
+        const copyBtn = document.querySelectorAll('.copy-btn') as NodeListOf<HTMLElement>;
+        const notification = document.getElementById('notification-ele') as HTMLElement;
+
+        copyBtn?.forEach(btn => {
+            btn.addEventListener('click', () => {
+                console.log(111);
+                if (btn.dataset.url) {
+                    navigator.clipboard.writeText(btn.dataset.url);
+                    gsap.to(notification, {
+                        opacity: 1,
+                        y: 10,
+                        duration: 0.5,
+                        ease: 'power2.inOut',
+                        onComplete: () => {
+                            gsap.to(notification, {
+                                opacity: 0,
+                                y: -10,
+                                duration: 0.5,
+                                delay: 1,
+                                ease: 'power2.inOut'
+                            });
+                        }
+                    });
+                }
+            })
+        });
+    });
+
+</script>

@@ -9,9 +9,13 @@ import { Image } from 'astro:assets';
 import GalleryNormal from './galleryNormal.astro';
 import NavBar from './navBar.astro';
 import TitleText from './titleText.astro';
+import SiteFooter from './siteFooter.astro';
+import ActionNotification from './actionNotification.astro';
+
 ---
 
 <div class="flex flex-col max-w-[1440px] w-full ">
+	<ActionNotification />
 	<Header />
 	<!-- <Gallery client:only="react"/> -->x
 	<!-- <GalleryNormal /> -->
@@ -23,6 +27,7 @@ import TitleText from './titleText.astro';
 			))
 		}
 	</div>
+	<SiteFooter />
 	<NavBar />
 </div>
 

@@ -33,7 +33,7 @@
                 },
                 {
                     "siteName": "FWA",
-                    "siteUrl": "https://www.fwa.com/",
+                    "siteUrl": "https://thefwa.com/",
                     "text": "创立于2000年的全球顶级数字创意奖项，专注于评选最具创新性的网站和数字项目。特别关注前沿的交互设计、动画效果和技术实现。平台提供深入的项目分析，是了解数字创意发展趋势的重要窗口。",
                     "hashTags": ["设计", "灵感", "创意"],
                     "customSize": {
@@ -42,7 +42,7 @@
                     }
                 },
                 {
-                    "siteName": "CSSDesignawards",
+                    "siteName": "CSS Design Awards",
                     "siteUrl": "https://www.cssdesignawards.com/",
                     "text": "专注于CSS和前端技术创新的网页设计奖项，重点关注网站的技术实现和用户体验。评选内容包括响应式设计、动画效果和代码质量等。获奖作品展示了前端技术的创新应用，是开发者和设计师的学习资源。",
                     "hashTags": ["设计", "灵感", "创意"]
@@ -62,16 +62,23 @@
                 },
                 {
                     "siteName": "godly",
-                    "siteUrl": "https://www.godly.com/",
+                    "siteUrl": "https://godly.website/",
                     "text": "专业的网页设计灵感平台，精选全球最具创新性的网站设计作品。关注现代UI设计、交互体验和视觉表现，每个案例都配有设计分析和技术说明。定期更新设计趋势，是网页设计师和开发者的参考资源。",
                     "hashTags": ["审美", "作品", "灵感"]
                 },
                 {
                     "siteName": "landbook",
-                    "siteUrl": "https://landbook.io/",
+                    "siteUrl": "https://land-book.com/",
                     "text": "高质量的网页设计案例平台，专注于展示优秀的着陆页和网站首页。涵盖各类行业和风格，提供详细的设计元素分类，包括配色、排版、交互等维度，帮助设计师快速找到设计参考。",
                     "hashTags": ["设计", "灵感", "创意"]
+                },
+                {
+                    "siteName": "savee",
+                    "siteUrl": "https://savee.it/",
+                    "text": "极简风格的创意灵感收藏平台，专注于视觉艺术和设计作品的分享。支持创建个性化收藏夹，智能推荐相似内容。界面优雅简约，图片展示清晰，是设计师寻找灵感和收集素材的理想工具。",
+                    "hashTags": ["设计", "灵感", "创意"]
                 }
+                
                 
             ]
         }
@@ -105,8 +112,8 @@
                 },
                 {
                     "siteName": "lottie",
-                    "siteUrl": "https://lottie.github.io/",
-                    "text": "Effects动画导出为轻量级JSON格式。支持在Web、iOS、Android等平台完美重现复杂动画效果。具有优秀的性能表现，是设计师和开发者之间传递动画的标准方案。",
+                    "siteUrl": "https://lottiefiles.com/",
+                    "text": "由Airbnb开源的跨平台动画标准，可将After Effects动画导出为轻量级JSON格式。支持Web、iOS、Android等平台完美重现矢量动画，提供丰富的动画资源市场。具有出色的性能表现，是设计师和开发者传递动画的首选方案。",
                     "hashTags": ["设计", "产品", "UI"]
                 }
             ]
@@ -124,7 +131,7 @@
                 {
                     "siteName": "spline",
                     "siteUrl": "https://spline.design/",
-                    "text": "3D内容的门槛。提供直观界面和简单操作，无需编程即可创建3D场景和交互体验。支持实时预览和一键导出，内置丰富素材库，特别适合产品展示和营销内容制作。",
+                    "text": "面向设计师的3D创作工具，降低了创建3D内容的门槛。提供直观的界面和简单的操作方式，无需编程即可设计3D场景和交互体验。支持实时预览和Web端部署，内置丰富的素材库和模板，是快速创建3D数字产品的理想工具。",
                     "hashTags": ["设计", "产品", "3D"]
                 }
             ]
@@ -171,7 +178,7 @@
             "areaSites": [
                 {
                     "siteName": "unicorn",
-                    "siteUrl": "https://unicorn.com/",
+                    "siteUrl": "https://www.unicorn.studio/",
                     "text": "专业的WebGL创意开发平台，提供可视化的Shader编辑和调试工具。支持实时预览和性能分析，内置丰富的效果模板和材质库。简化了复杂视觉效果的开发流程，适合创建高性能的网页图形应用。",
                     "hashTags": ["设计", "产品", "3D"]
                 },
@@ -209,7 +216,7 @@
                     "siteName": "cursor",
                     "siteUrl": "https://www.cursor.com/",
                     "text": "基于AI技术的新一代代码编辑器，集成了强大的代码生成和优化功能。支持自然语言交互，智能代码补全和重构建议。具备传统编辑器的核心功能，同时提供AI辅助编程体验，帮助开发者提高编码效率。",
-                    "hashTags": ["开发", "代码", "编辑器"]
+                    "hashTags": ["开发", "代码","AI", "编辑器"]
                 },
                 {
                     "siteName": "windsurf",
@@ -226,6 +233,74 @@
                
             ]
         },
+        {
+            "areaName": "在线编辑器",
+            "folderName": "online-editor",
+            "areaSites": [
+                {
+                    "siteName": "codepen", 
+                    "siteUrl": "https://codepen.io/",
+                    "text": "全球最大的前端代码分享和展示平台，支持HTML、CSS和JavaScript的实时编辑和预览。提供社区功能让开发者分享作品和交流经验，内置代码格式化和调试工具。丰富的用户作品是学习前端技术和寻找灵感的宝库。",
+                    "hashTags": ["开发", "代码", "编辑器"]
+                },
+                {
+                    "siteName": "codesandbox",
+                    "siteUrl": "https://codesandbox.io/",
+                    "text": "现代化的在线IDE平台，支持React、Vue等主流前端框架的开发环境。提供容器化的沙箱环境，可快速创建和部署Web应用。支持实时协作和版本控制，集成了NPM包管理，是团队开发和原型验证的理想工具。",
+                    "hashTags": ["开发", "代码", "编辑器"]
+                },
+                {
+                    "siteName": "StackBlitz",
+                    "siteUrl": "https://stackblitz.com/",
+                    "text": "基于WebContainer技术的在线开发环境，提供接近本地的开发体验。支持Node.js后端开发，集成了VS Code编辑器核心功能。快速启动各类框架模板，支持实时预览和在线部署，适合全栈开发和技术学习。",
+                    "hashTags": ["开发", "代码", "编辑器"]
+                }
+            ]
+        },
+        {
+            "areaName": "代码生成",
+            "folderName": "dev-ai",
+            "areaSites": [
+                {
+                    "siteName": "bolt",
+                    "siteUrl": "https://bolt.new/",
+                    "text": "基于StackBlitz技术的浏览器内AI开发助手，提供全栈应用开发能力。通过简洁的聊天式界面，用户可以通过自然语言提示AI代理进行代码修改，这些改动会在WebContainers开发环境中实时更新和呈现。",
+                    "hashTags": ["开发", "代码", "AI"]
+                },
+                {
+                    "siteName": "v0",
+                    "siteUrl": "https://v0.dev/",
+                    "text": "Vercel开发的AI UI生成工具，专注于通过自然语言生成Tailwind CSS和React组件代码。支持组件预览和代码导出，可直接集成到现有项目中。提供丰富的组件模板，帮助快速构建现代化的用户界面。",
+                    "hashTags": ["开发", "代码", "AI"]
+                }
+            ]
+        },
+       
+        {
+            "areaName": "项目部署",
+            "folderName": "dev-deploy",
+            "areaSites": [
+                {
+                    "siteName": "vercel",
+                    "siteUrl": "https://vercel.com/",
+                    "text": "现代化的云端部署和托管平台，专注于前端和Jamstack应用。提供Git集成的自动部署，Edge Functions无服务器计算，全球CDN分发网络。独特的预览部署功能让团队协作和代码审查更高效。",
+                    "hashTags": ["开发", "代码", "部署"]
+                },
+                {
+                    "siteName": "netlify",
+                    "siteUrl": "https://www.netlify.com/",
+                    "text": "面向现代Web项目的自动化部署平台，提供完整的CI/CD工作流。支持表单处理、身份验证、无服务器函数等内置服务。强大的Edge网络确保全球快速访问，适合静态网站和Jamstack应用部署。",
+                    "hashTags": ["开发", "代码", "部署"]
+                },
+                {
+                    "siteName": "zeabur",
+                    "siteUrl": "https://zeabur.com/",
+                    "text": "新兴的云原生应用部署平台，支持容器化部署和服务编排。提供简单直观的界面操作，自动化的构建部署流程。内置数据库、对象存储等服务，特别适合小型团队和个人开发者使用。",
+                    "hashTags": ["开发", "代码", "部署"]
+                }
+            ]
+        },
+
         {
             "areaName": "浏览器插件",
             "folderName": "web-extensions",
@@ -244,6 +319,86 @@
     "menuName": "开发资源",
     "menuId": "section-4",
     "data": [
+        {
+            "areaName": "前端框架",
+            "folderName": "dev-framework",
+            "areaSites": [
+                {
+                    "siteName": "nextjs",
+                    "siteUrl": "https://nextjs.org/",
+                    "text": "基于React的全栈Web框架，提供服务器端渲染、静态页面生成、路由系统等核心功能。支持增量静态再生成、API路由、自动图片优化等现代特性。其零配置设计和优秀的开发体验，使其成为企业级React应用的首选框架。",
+                    "hashTags": ["开发", "React", "前端框架"]
+                },
+                {
+                    "siteName": "nuxtjs",
+                    "siteUrl": "https://nuxt.com/",
+                    "text": "Vue生态系统中的通用型应用框架，专注于开发者体验和性能优化。提供自动路由、数据获取、状态管理等模块化功能。支持服务器端渲染和静态站点生成，内置SEO优化，是构建Vue应用的理想选择。",
+                    "hashTags": ["开发", "Vue", "前端框架"]
+                },
+                {
+                    "siteName": "astro",
+                    "siteUrl": "https://astro.build/",
+                    "text": "现代化的静态站点生成器，采用群岛架构设计。支持多框架组件集成，默认输出零JavaScript的高性能页面。提供内容集合、图片优化、动态导入等特性，特别适合构建内容驱动的网站。",
+                    "hashTags": ["开发", "多框架支持", "前端框架"]
+                },
+                {
+                    "siteName": "svelte",
+                    "siteUrl": "https://svelte.dev/",
+                    "text": "创新的前端编译型框架，在构建时将组件编译为高效的原生JavaScript。无虚拟DOM设计，提供简洁的模板语法和响应式系统。体积小、运行快，适合构建轻量级高性能的Web应用。",
+                    "hashTags": ["开发", "代码", "前端框架"]
+                }
+            ]
+        },
+        {
+            "areaName": "登录认证",
+            "folderName": "dev-auth",
+            "areaSites": [
+                {
+                    "siteName": "better-auth",
+                    "siteUrl": "https://better-auth.com/",
+                    "text": "轻量级的身份认证库，专注于提供基础的用户认证功能。支持用户名密码、社交登录等多种认证方式，配置简单灵活。适合小型项目快速集成基础的登录认证功能。",
+                    "hashTags": ["开发", "代码", "登录认证"]
+                },
+                {
+                    "siteName": "authjs",
+                    "siteUrl": "https://authjs.dev/",
+                    "text": "Next.js生态的身份认证方案，提供完整的认证流程和会话管理。支持多种认证提供商，内置防护机制，使用TypeScript开发。适合构建企业级的身份验证系统。",
+                    "hashTags": ["开发", "代码", "登录认证"]
+                },
+                {
+                    "siteName": "clerk",
+                    "siteUrl": "https://clerk.com/",
+                    "text": "现代化的用户管理平台，提供完整的身份验证和用户管理解决方案。包含用户注册、多因素认证、组织管理等功能，并提供优秀的开发者体验和管理界面。",
+                    "hashTags": ["开发", "代码", "登录认证"]
+                }
+            ]
+        },
+        {
+            "areaName": "数据库及操作",
+            "folderName": "dev-database",
+            "areaSites": [
+                {
+                    "siteName": "supabase",
+                    "siteUrl": "https://supabase.com/",
+                    "text": "开源的后端即服务平台，提供PostgreSQL数据库、身份验证、实时订阅等功能。自带管理界面，支持数据库操作、用户管理和API调试。内置行级安全和边缘函数，可快速构建全栈应用。",
+                    "hashTags": ["开发", "代码", "数据库"]
+                },
+                {
+                    "siteName": "prisma",
+                    "siteUrl": "https://www.prisma.io/",
+                    "text": "下一代Node.js和TypeScript ORM工具，支持PostgreSQL、MySQL等多种数据库。提供类型安全的查询构建器，自动生成类型定义。简化数据库迁移和模式管理，大幅提升开发效率。",
+                    "hashTags": ["开发", "代码", "数据库操作"]
+                },
+                {
+                    "siteName": "drizzle",
+                    "siteUrl": "https://orm.drizzle.team/",
+                    "text": "轻量级TypeScript ORM框架，专注于开发体验和性能优化。采用SQL优先理念，支持类型推断和代码自动补全。提供简洁的迁移API和查询构建器，适合构建现代数据驱动应用。",
+                    "hashTags": ["开发", "代码", "数据库操作"]
+                }
+             
+
+            ]
+        },
         {
             "areaName": "动效交互",
             "folderName": "dev-animation",
@@ -273,7 +428,7 @@
                 {
                     "siteName": "threejs",
                     "siteUrl": "https://threejs.org/",
-                    "text": "3D渲染库，简化了在浏览器中创建3D内容的复杂度。提供丰富的3D对象、材质系统和光照效果，支持模型加载和物理模拟。活跃的社区提供大量示例和学习资源。",
+                    "text": "前端领域最流行的3D渲染库，简化了在浏览器中创建3D内容的复杂度。提供丰富的3D对象、材质系统和光照效果，支持模型加载和物理模拟。活跃的社区提供大量示例和学习资源。",
                     "hashTags": ["开发", "代码", "3D"]
                 },
                 {
@@ -315,7 +470,7 @@
                 
                 {
                     "siteName": "d3js",
-                    "siteUrl": "https://www.chartjs.org/",
+                    "siteUrl": "https://d3js.org/",
                     "text": "最流行的数据可视化库，通过直接操作DOM创建动态图表。提供强大的数据处理和绘图API，灵活性极高。支持复杂的自定义可视化需求，是创建独特数据展示效果的专业工具，广泛应用于数据新闻和科学可视化。",
                     "hashTags": ["开发", "代码", "数据图表"]
                 },
@@ -332,6 +487,12 @@
             "folderName": "dev-ui",
             "areaSites": [
                 {
+                    "siteName": "radixUI",
+                    "siteUrl": "https://www.radix-ui.com/",
+                    "text": "专注于无障碍的React底层UI组件库，提供高度可定制的无状态组件。组件设计遵循WAI-ARIA规范，支持键盘导航和屏幕阅读。是构建可访问性良好的现代Web应用的基础工具。",
+                    "hashTags": ["开发", "代码", "UI组件"]
+                },
+                {
                     "siteName": "shadcn-ui",
                     "siteUrl": "https://ui.shadcn.com/",
                     "text": "基于Radix UI和Tailwind CSS的现代组件集合。提供可复制的源代码而非传统组件库，让开发者完全掌控样式和功能。组件设计优雅，支持深色模式和无障碍访问，适合快速构建高质量的Web应用界面。",
@@ -345,7 +506,7 @@
                 },
                 {
                     "siteName": "motion primitives",
-                    "siteUrl": "https://motionprimitives.com/",
+                    "siteUrl": "https://motion-primitives.com/",
                     "text": "专注于动画效果的React组件库，提供基础的动画原语集合。简化了复杂动画的实现过程，支持手势交互和布局动画。组件轻量且性能优异，特别适合构建流畅的页面过渡效果。",
                     "hashTags": ["开发", "代码", "UI组件"]
                 },
@@ -354,6 +515,19 @@
                     "siteUrl": "https://reactbits.dev/",
                     "text": "精选的React组件资源库，提供大量可定制的现代UI组件。每个组件都包含完整的源码和使用示例，支持快速集成和样式调整。注重开发体验和代码质量，帮助开发者快速构建专业级界面。",
                     "hashTags": ["开发", "代码", "UI组件"]
+                },
+                
+                {
+                    "siteName": "ant Design",
+                    "siteUrl": "https://ant.design/",
+                    "text": "蚂蚁集团开源的企业级UI组件库，基于React技术栈开发。提供丰富的组件和完善的设计规范，支持国际化和主题定制。组件API设计严谨，文档完善，是构建企业级中后台产品的理想选择。",
+                    "hashTags": ["开发", "React", "UI组件"]
+                },
+                {
+                    "siteName": "element",
+                    "siteUrl": "https://element-plus.org/",
+                    "text": "基于Vue 3的组件库，提供优雅简洁的设计风格和丰富的组件类型。支持按需引入和主题定制，文档详尽，使用简单。是Vue技术栈开发者的首选UI框架之一。",
+                    "hashTags": ["开发", "Vue", "UI组件"]
                 }
             ]
         }

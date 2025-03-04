@@ -100,8 +100,9 @@ import siteData from '../../data/siteData.json';
                         // });
                         
                         // body元素是滚动的容器 所以要通过它来调用scrollTo方法才可以
+                        // 要判断页面宽度 相当于处理响应式不同版式的逻辑
                         document.body.scrollTo({
-                            top: targetElement.offsetTop - 40 ,
+                            top: targetElement.offsetTop - (innerWidth < 1280 ? 80 : 200) ,
                             behavior: 'smooth'
                         });
                         
