@@ -9,7 +9,16 @@ import '../styles/global.css';
 		<meta name="viewport" content="width=device-width" />
 		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 		<meta name="generator" content={Astro.generator} />
-		<title>Astro Basics</title>
+		<title>创意开发资源合集 ｜ 好奇代码 hellocode</title>
+		<meta name="description" content="好奇代码整合了设计与开发领域的优质工具、框架和灵感来源。包含UI/UX设计工具、动效交互库、三维创作平台、前端框架、部署服务等全方位资源，为设计师和开发者提供一站式创意开发工具箱。">
+		<meta name="keywords" content="设计工具,动效交互,三维创作,前端框架,部署服务,创意开发,资源合集,好奇代码,前端开发,网站开发,Javascript,Nodejs,HTML,CSS,Vue,React,Svelte,Solid,Astro,Tailwind,Figma,Rive,Blender,Spline,Sketchfab,Lottie,Three.js,WebGL,Web3D,">
+		<meta name="author" content="好奇代码">
+		<script is:inline>
+			const theme = localStorage.getItem('theme') || 'light';
+			if (theme === 'dark') {
+			  document.documentElement.classList.add('dark');
+			}
+		  </script>
 	</head>
 	<body class="flex flex-col items-center">
 		<slot />

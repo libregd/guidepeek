@@ -40,7 +40,7 @@ const webLogo = await import(`../../../assets/imgs/webLogos/${folderName}/${site
                     class="xl:scale-120 scale-100 shrink-0 origin-left"
                     style={`width: ${customSize?.width || 30}px; height: ${customSize?.height || 30}px`}
                 />
-                <span class="font-openSans font-[600] text-[18px] xl:text-[24px] capitalize">{siteName}</span>
+                <span style={`margin-left: ${customSize?.width  === 120 ? 10 : 0}px`} class="font-openSans font-[600] text-[18px] xl:text-[24px] capitalize">{siteName}</span>
                 {
                     nationality && (
                         <NationFlag nation={nationality} />
