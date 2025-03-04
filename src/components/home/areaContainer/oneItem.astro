@@ -23,7 +23,7 @@ interface OneItemProps {
 const { siteName, siteUrl, text, folderName , hashTags, customSize, nationality, mediaLinks } = Astro.props;
 
 // 动态导入图片
-const webLogo = await import(`../../../assets/imgs/webLogos/${folderName}/${siteName}.png`);
+// const webLogo = await import(`../../../assets/imgs/webLogos/${folderName}/${siteName}.png`);
 
 ---
 
@@ -34,7 +34,7 @@ const webLogo = await import(`../../../assets/imgs/webLogos/${folderName}/${site
         <a href={siteUrl} target="_blank">
             <div class="flex items-center gap-2 xl:gap-5">
                 <img 
-                    src={webLogo.default.src} 
+                    src={`/imgs/webLogos/${folderName}/${siteName}.png`} 
                     alt="Logo" 
                     class="xl:scale-120 scale-100 shrink-0 origin-left"
                     style={`width: ${customSize?.width || 30}px; height: ${customSize?.height || 30}px`}
