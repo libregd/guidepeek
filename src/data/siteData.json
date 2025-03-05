@@ -294,7 +294,7 @@
                 },
                 {
                     "siteName": "zeabur",
-                    "siteUrl": "https://zeabur.com/",
+                    "siteUrl": "https://zeabur.com?referralCode=hellocode",
                     "text": "新兴的云原生应用部署平台，支持容器化部署和服务编排。提供简单直观的界面操作，自动化的构建部署流程。内置数据库、对象存储等服务，特别适合小型团队和个人开发者使用。",
                     "hashTags": ["有国内服务器", "Jamstack","CI/CD", "快速部署"]
                 }
