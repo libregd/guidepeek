@@ -98,7 +98,7 @@ const { siteName, siteUrl, text, folderName , hashTags, customSize, nationality,
 
         copyBtn?.forEach(btn => {
             btn.addEventListener('click', () => {
-                console.log(111);
+                // console.log(111);
                 if (btn.dataset.url) {
                     navigator.clipboard.writeText(btn.dataset.url);
                     gsap.to(notification, {
