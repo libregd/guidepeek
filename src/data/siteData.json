@@ -272,6 +272,12 @@
                     "siteUrl": "https://v0.dev/",
                     "text": "Vercel开发的AI UI生成工具，专注于通过自然语言生成Tailwind CSS和React组件代码。支持组件预览和代码导出，可直接集成到现有项目中。提供丰富的组件模板，帮助快速构建现代化的用户界面。",
                     "hashTags": ["代码生成", "React组件", "Tailwind","AI编程"]
+                },
+                {
+                    "siteName": "locofy",
+                    "siteUrl": "https://www.locofy.ai/",
+                    "text": "将设计稿转换为生产就绪的代码的AI工具。支持从Figma、Adobe XD等设计工具导入，自动生成React、Vue等框架代码。提供组件复用和样式管理，可导出完整项目代码，加速设计到开发的转换过程。",
+                    "hashTags": ["设计转代码", "代码生成", "工作流","AI"]
                 }
             ]
         },
