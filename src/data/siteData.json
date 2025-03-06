@@ -356,6 +356,43 @@
             ]
         },
         {
+            "areaName": "跨平台开发",
+            "folderName": "dev-cross",
+            "areaSites": [
+                {
+                    "siteName": "react-native",
+                    "siteUrl": "https://reactnative.dev/",
+                    "text": "Facebook开源的跨平台移动应用开发框架，使用React语法开发原生应用。支持热重载、原生模块集成和自定义组件。拥有庞大的生态系统和活跃的社区支持，是构建高性能移动应用的理想选择。",
+                    "hashTags": ["跨平台", "移动应用", "高性能"]
+                },
+                {
+                    "siteName": "flutter",
+                    "siteUrl": "https://flutter.dev/",
+                    "text": "Google推出的UI开发框架，使用Dart语言构建跨平台应用。采用自绘引擎实现高性能渲染，提供丰富的Material和Cupertino风格组件。支持热重载，拥有完整的开发工具链，适合开发精美的移动应用。",
+                    "hashTags": ["跨平台", "移动应用", "高性能"]
+                },
+                {
+                    "siteName": "uniapp",
+                    "siteUrl": "https://uniapp.dcloud.net.cn/",
+                    "text": "基于Vue的跨端开发框架，一套代码可发布到iOS、Android、Web等多个平台。采用Vue语法，支持条件编译和平台特有API。提供丰富的组件和插件市场，是国内流行的跨平台开发解决方案。",
+                    "hashTags": ["跨平台", "移动应用", "高性能"]
+                },
+                {
+                    "siteName": "electron",
+                    "siteUrl": "https://www.electronjs.org/",
+                    "text": "使用JavaScript、HTML和CSS构建跨平台桌面应用的开源框架。集成Node.js和Chromium内核，支持访问系统API。提供自动更新、崩溃报告等功能，是开发现代桌面应用的主流选择。",
+                    "hashTags": ["跨平台", "桌面应用", "高性能"]
+                },
+                {
+                    "siteName": "tauri",
+                    "siteUrl": "https://tauri.app/",
+                    "text": "新一代桌面应用开发框架，使用Rust构建后端，前端支持任意Web框架。相比Electron具有更小的安装包体积和更低的内存占用。提供安全的系统API访问，适合构建轻量级桌面应用。",
+                    "hashTags": ["跨平台", "桌面应用", "高性能"]
+                }
+              
+            ]
+        },
+        {
             "areaName": "登录认证",
             "folderName": "dev-auth",
             "areaSites": [
