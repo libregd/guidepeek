@@ -378,6 +378,12 @@
                     "hashTags": ["跨平台", "移动应用", "高性能"]
                 },
                 {
+                    "siteName": "taro",
+                    "siteUrl": "https://taro.zone/",
+                    "text": "京东开源的跨端开发框架，基于React/Vue/Nerv语法开发，一套代码可编译运行于微信/支付宝等小程序、H5、React Native等多个平台。提供丰富的组件库和插件生态，支持多端差异化处理，是国内主流的跨平台解决方案。",
+                    "hashTags": ["跨平台", "移动应用", "高性能","京东"]
+                },
+                {
                     "siteName": "electron",
                     "siteUrl": "https://www.electronjs.org/",
                     "text": "使用JavaScript、HTML和CSS构建跨平台桌面应用的开源框架。集成Node.js和Chromium内核，支持访问系统API。提供自动更新、崩溃报告等功能，是开发现代桌面应用的主流选择。",
@@ -440,6 +446,36 @@
                 }
              
 
+            ]
+        },
+        {
+            "areaName": "内容管理系统",
+            "folderName": "dev-cms",
+            "areaSites": [
+                {
+                    "siteName": "strapi",
+                    "siteUrl": "https://strapi.io/",
+                    "text": "流行的开源无头CMS系统，提供强大的内容建模和API生成能力。自带管理面板，支持插件扩展和自定义字段。内置用户认证和权限管理，可快速搭建各类内容驱动的应用后台。适合构建现代化的内容管理平台。",
+                    "hashTags": ["内容管理", "无头CMS", "API优先", "开源系统"]
+                },
+                {
+                    "siteName": "payload",
+                    "siteUrl": "https://payloadcms.com/",
+                    "text": "基于TypeScript的自托管CMS系统，采用MongoDB存储。提供强类型的API和管理界面，支持字段级权限控制和文档版本管理。内置认证、上传和搜索功能，开发体验优秀。适合需要完全控制的企业级项目。",
+                    "hashTags": ["TypeScript", "MongoDB", "自托管CMS", "企业级"]
+                },
+                {
+                    "siteName": "sanity",
+                    "siteUrl": "https://www.sanity.io/",
+                    "text": "实时协作的结构化内容平台，采用GROQ查询语言。提供可定制的编辑界面和强大的内容编排能力。支持实时预览和版本控制，包含CDN分发和图像处理。适合需要灵活内容模型的创意项目。",
+                    "hashTags": ["结构化内容", "实时协作", "GROQ", "内容平台"]
+                },
+                {
+                    "siteName": "contentful",
+                    "siteUrl": "https://www.contentful.com/",
+                    "text": "企业级的API优先内容平台，提供全球化内容管理和分发。支持内容复用和工作流管理，集成丰富的第三方服务。强调内容模型的灵活性和可扩展性，适合大规模的数字化项目和多渠道内容发布。",
+                    "hashTags": ["企业CMS", "全球化", "内容分发", "多渠道发布"]
+                }
             ]
         },
         {
