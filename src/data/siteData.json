@@ -475,6 +475,18 @@
                     "siteUrl": "https://www.contentful.com/",
                     "text": "企业级的API优先内容平台，提供全球化内容管理和分发。支持内容复用和工作流管理，集成丰富的第三方服务。强调内容模型的灵活性和可扩展性，适合大规模的数字化项目和多渠道内容发布。",
                     "hashTags": ["企业CMS", "全球化", "内容分发", "多渠道发布"]
+                },
+                {
+                    "siteName": "storyblok",
+                    "siteUrl": "https://www.storyblok.com/",
+                    "text": "可视化的无头CMS平台，提供组件化的内容编辑体验。支持实时预览和多语言管理，内置CDN和图像优化。采用模块化架构，可通过插件扩展功能。适合构建现代化的内容驱动网站和应用。",
+                    "hashTags": ["无头CMS", "可视化编辑", "组件系统", "多语言"]
+                },
+                {
+                    "siteName": "apostrophe",
+                    "siteUrl": "https://apostrophecms.com/",
+                    "text": "企业级Node.js CMS框架，专注于内容编辑体验和站点性能。提供页面构建器和富文本编辑，支持自定义工作流和权限控制。采用MongoDB存储，可扩展性强，适合构建大型内容网站。",
+                    "hashTags": ["Node.js", "页面构建", "MongoDB", "可自托管"]
                 }
             ]
         },
