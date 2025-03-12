@@ -1,0 +1,35 @@
+---
+
+interface Props {
+    date: string;
+
+    type: string;
+    title: string;
+    folderName: string;
+}
+
+const { date, type, title, folderName } = Astro.props;
+
+---
+
+<div class="flex items-center gap-2">
+    <div class="flex items-center gap-2 xl:text-xl text-sm font-light">
+     <span class="w-6 xl:w-auto opacity-30">{date}</span>
+     <span>{type}</span>
+    </div>
+     <span class="font-light">｜</span>
+    <a href={`#target-${folderName}`}>
+        <div class="flex items-center gap-2">
+            <div class="xl:w-6 xl:h-6 w-5 h-5">
+            <slot />
+            </div>
+            <span class="text-sm xl:text-xl">{title}</span>
+        </div>
+    </a>
+ </div>
+
+<style>
+    :global(#target-dev-payment), :global(#target-dev-ai-app), :global(#target-dev-cms) {
+        scroll-margin-top: 200px;
+      }
+</style>

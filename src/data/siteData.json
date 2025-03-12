@@ -399,6 +399,24 @@
             ]
         },
         {
+            "areaName": "AI开发",
+            "folderName": "dev-ai-app",
+            "areaSites": [
+                {
+                    "siteName": "mastra",
+                    "siteUrl": "https://mastra.ai/",
+                    "text": "是TypeScript AI 框架。 由Gatsby 团队开发：使用现代JS/TS堆栈对AI功能进行原型设计和生产，旨在简化 AI 应用程序和功能的构建过程，它提供了一组核心功能，包括工作流、代理、检索增强生成（RAG）、集成和评估。",
+                    "hashTags": ["AI", "React", "应用开发"]
+                },
+                {
+                    "siteName": "AISDK",
+                    "siteUrl": "https://sdk.vercel.ai/",
+                    "text": "Vercel推出的AI开发工具包,提供了统一的API接口访问各类AI模型。支持流式响应、提示词管理、对话上下文等功能,可轻松接入OpenAI、Anthropic等服务。适合快速开发AI聊天和生成类应用。",
+                    "hashTags": ["AI", "React", "应用开发"]
+                }
+            ]
+        },
+        {
             "areaName": "登录认证",
             "folderName": "dev-auth",
             "areaSites": [
@@ -446,6 +464,34 @@
                 }
              
 
+            ]
+        },
+        {
+            "areaName": "订阅收款",
+            "folderName": "dev-payment",
+            "areaSites": [
+                {
+                    "siteName": "stripe",
+                    "siteUrl": "https://stripe.com/",
+                    "text": "全球领先的支付平台，提供完整的支付基础设施。支持多种支付方式和货币，包含防欺诈系统。提供丰富的API和开发工具，可快速集成在线支付功能。",
+                    "hashTags": ["支付平台", "电子商务", "支付基础设施"],
+                    "customSize":{
+                        "width":50,
+                        "height":25
+                    }
+                },
+                {
+                    "siteName": "paypal",
+                    "siteUrl": "https://www.paypal.com/",
+                    "text": "知名的在线支付服务商，专注于安全便捷的跨境支付。支持个人和企业账户，提供买家保护机制。集成简单，适合电商和数字产品交易使用。",
+                    "hashTags": ["支付平台", "跨境支付", "电子商务"]
+                },
+                {
+                    "siteName": "creem",
+                    "siteUrl": "https://www.creem.io/",
+                    "text": "专注于个人开发者的收款平台，支持全球范围内的收款和提现。提供简单易用的API和SDK，可快速集成到应用中。支持多种支付方式，适合独立开发者和小型团队使用。",
+                    "hashTags": ["支付平台", "个人开发者收款", "简单高效"]
+                }
             ]
         },
         {

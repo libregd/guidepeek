@@ -12,6 +12,8 @@ import TitleText from './titleText.astro';
 import SiteFooter from './siteFooter.astro';
 import ActionNotification from './actionNotification.astro';
 
+import NewAdd from './newAdd.astro';
+
 ---
 
 <div class="flex flex-col max-w-[1440px] w-full ">
@@ -20,6 +22,7 @@ import ActionNotification from './actionNotification.astro';
 	<!-- <Gallery client:only="react"/> -->x
 	<!-- <GalleryNormal /> -->
 	<TitleText />
+	<NewAdd />
 	<div class="flex flex-col pt-10">
 		{
 			SiteData.map((data) => (
