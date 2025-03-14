@@ -366,6 +366,18 @@
                     "hashTags": ["跨平台", "移动应用", "高性能"]
                 },
                 {
+                    "siteName": "expo",
+                    "siteUrl": "https://expo.dev/",
+                    "text": "基于React Native的开发管理平台和工具链,提供了零配置的开发环境和部署流程。内置大量常用API和UI组件,支持热重载和实时预览。可直接发布到应用商店,是快速开发React Native应用的最佳入门方案。",
+                    "hashTags": ["跨平台", "移动应用", "React Native"]
+                },
+                {
+                    "siteName": "lynx",
+                    "siteUrl": "https://lynxjs.org/",
+                    "text": "字节跳动开源的跨平台开发框架，基于React Native架构，采用自研渲染引擎提供高性能Web渲染。支持完整RN API，可实现一套代码同时运行在移动端和Web端，是跨平台开发的新选择。",
+                    "hashTags": ["跨平台", "字节跳动", "高性能"]
+                },
+                {
                     "siteName": "flutter",
                     "siteUrl": "https://flutter.dev/",
                     "text": "Google推出的UI开发框架，使用Dart语言构建跨平台应用。采用自绘引擎实现高性能渲染，提供丰富的Material和Cupertino风格组件。支持热重载，拥有完整的开发工具链，适合开发精美的移动应用。",
