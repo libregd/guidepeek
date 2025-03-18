@@ -281,7 +281,24 @@
                 }
             ]
         },
-       
+        {
+            "areaName": "数据分析",
+            "folderName": "dev-analysis",
+            "areaSites": [
+                {
+                    "siteName": "postHog",
+                    "siteUrl": "https://posthog.com/",
+                    "text": "开源的产品分析平台，提供用户行为追踪、漏斗分析、会话录制等功能。支持A/B测试、特征管理和用户调查,可部署私有化或使用云服务。内置数据可视化工具,帮助团队理解用户行为并优化产品体验。",
+                    "hashTags": ["数据分析", "用户行为分析", "产品分析"]
+                },
+                {
+                    "siteName": "plausible",
+                    "siteUrl": "https://plausible.io/",
+                    "text": "轻量级网站分析工具，注重隐私保护和简单易用。不使用Cookie，完全符合GDPR规范。提供实时访客数据、来源分析、页面浏览等核心指标，支持自定义事件追踪。适合需要替代Google Analytics的网站使用。",
+                    "hashTags": ["数据分析", "用户行为分析", "产品分析"]
+                }
+            ]
+        },
         {
             "areaName": "项目部署",
             "folderName": "dev-deploy",
@@ -428,6 +445,7 @@
                 }
             ]
         },
+        
         {
             "areaName": "登录认证",
             "folderName": "dev-auth",
